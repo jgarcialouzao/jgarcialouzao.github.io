@@ -1,0 +1,38 @@
+---
+title: "Current Research"
+description: "Ongoing projects and research agenda"
+---
+
+This page is intentionally selective. It highlights active projects rather than duplicating the publication record.
+
+::: {.callout-note}
+## Complete before publishing
+Replace the examples below with genuinely active projects, confirmed coauthors, and public paper or slide links. The blocks can be copied for additional projects.
+:::
+
+## Firms, workers, and labor-market institutions
+
+### Project title
+*with Coauthor Name*
+
+Two or three sentences explaining the economic question, identification strategy, data, and expected contribution.
+
+**Status:** Work in progress
+
+## Wage dynamics and inequality
+
+### Project title
+*with Coauthor Name*
+
+A short, nontechnical account of the question and why it matters. Add links only when materials are ready to circulate.
+
+**Status:** Work in progress
+
+## Structural change and policy
+
+### Project title
+*with Coauthor Name*
+
+Describe the project, emphasizing the economic mechanism and policy relevance rather than presenting a full abstract.
+
+**Status:** Work in progress
