@@ -4,7 +4,7 @@ title: "Current research projects"
 
 ::: {.entry}
 
-The Graying Job Ladder: The Role of Ageing for Reallocation and Growth
+### The Graying Job Ladder: The Role of Ageing for Reallocation and Growth
 
 <div class="meta">
 with <details class="coauthors">
