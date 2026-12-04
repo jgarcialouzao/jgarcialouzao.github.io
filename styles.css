@@ -37,4 +37,20 @@ body .navbar,body .entry,body .affiliation,body .page-footer,body details{border
 .page-columns .content{max-width:960px}
 
 /* Rounded Nordic accent */
-.hero h1 span{color:#8DAFC4!important} .quarto-title h1::after{content:".";color:#8DAFC4;font-weight:500} .quarto-title h1{letter-spacing:-.055em}
+
+
+/* Light Nordic-blue rounded signature dots. Apply after Quarto color overrides. */
+:root { --nordic-dot: #8DAFC4; }
+.hero h1 > .signature-dot { color:var(--nordic-dot)!important; }
+/* Page titles (About, Publications, Research, Policy, Media, Teaching) */
+body #quarto-content .quarto-title h1::after,
+body #quarto-content h1.title::after {
+  content:"."; color:var(--nordic-dot)!important; font-weight:600;
+  display:inline; margin-left:.025em;
+}
+/* Section headings, but not individual paper/project headings. */
+body #quarto-content main h2:not(.no-dot)::after,
+body #quarto-content .content h2:not(.no-dot)::after {
+  content:"."; color:var(--nordic-dot)!important; font-weight:600;
+  display:inline; margin-left:.025em;
+}
