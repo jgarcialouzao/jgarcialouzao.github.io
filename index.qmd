@@ -8,20 +8,16 @@ page-layout: full
 <h1>Jose Garcia-Louzao</h1>
 
 ::: {.affiliation}
-<div class="role">Head of the Applied Macroeconomics Research Division</div>
-<a href="https://www.lb.lt/en">Lietuvos bankas ↗</a>
-:::
+<div class="role">Head of the Applied Macroeconomics Research Division</div> <a href="https://www.lb.lt/en">Lietuvos bankas ↗</a>
+
 ::: {.affiliation}
-<div class="role">Associate Professor</div>
-<a href="https://www.vu.lt/en/">Vilnius University ↗</a>
-:::
+<div class="role">Associate Professor</div> <a href="https://www.vu.lt/en/">Vilnius University ↗</a>
+:
 ::: {.affiliation}
-<div class="role">Research Affiliate</div>
-<a href="https://www.cesifo.org/">CESifo Research Network ↗</a>
-:::
+<div class="role">Research Affiliate</div> <a href="https://www.cesifo.org/">CESifo Research Network ↗</a>
+
 ::: {.affiliation}
-<div class="role">Member</div>
-<a href="https://www.oecd.org/">OECD LinkEED 2.0 Network ↗</a>
+<div class="role">Member</div> <a href="https://www.oecd.org/">OECD LinkEED 2.0 Network ↗</a>
 :::
 
 <a class="cv-link" href="https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9">Curriculum vitae ↗</a>
