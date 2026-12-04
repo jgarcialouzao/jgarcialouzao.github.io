@@ -8,57 +8,41 @@ a,a:visited {color:var(--link)!important;text-underline-offset:4px} a:hover{colo
 .navbar {border-bottom:1px solid var(--line)} .navbar-brand {font-weight:600;letter-spacing:-.035em}
 .navbar-nav .nav-link {font-size:.82rem;letter-spacing:.055em;text-transform:uppercase;color:var(--navy)!important}
 #quarto-content .content {max-width:960px}
-/* Reset any built-in heading ornament, then draw a single inline circle on page titles only. */
-#quarto-content h1::before,#quarto-content h2::before,#quarto-content h3::before,
-#quarto-content h1::after,#quarto-content h2::after,#quarto-content h3::after {content:none!important}
-#quarto-content .quarto-title h1,#quarto-content h1.title {
- font-size:clamp(1.55rem,3.1vw,2.15rem)!important;font-weight:600!important;
- letter-spacing:.075em!important;text-transform:uppercase;line-height:1.25;
+/* Typography: no forced uppercase on the homepage. */
+#quarto-content .quarto-title h1, #quarto-content h1.title {
+ font-family:Manrope,Inter,sans-serif;font-size:clamp(1.65rem,3.2vw,2.2rem)!important;
+ font-weight:600!important;letter-spacing:.04em!important;text-transform:uppercase;line-height:1.25;
 }
+/* Main page title dot, very close to the final letter. */
 #quarto-content .quarto-title h1::after,#quarto-content h1.title::after {
  content:""!important;display:inline-block!important;width:.14em;height:.14em;
- border-radius:50%;background-color:var(--accent);margin-left:.12em;
- vertical-align:middle;transform:translateY(.06em);
+ border-radius:50%;background:#8DAFC4;margin-left:.06em;vertical-align:.1em;
 }
-/* Small section headings use a short accent line, never a dot. */
 #quarto-content main h2,#quarto-content .content h2 {
- font-size:clamp(.95rem,1.7vw,1.13rem)!important;font-weight:600!important;
- letter-spacing:.095em!important;text-transform:uppercase;line-height:1.5;
- margin:2.6rem 0 1.2rem;
+ font-size:1.05rem!important;font-weight:600!important;letter-spacing:.08em!important;
+ text-transform:uppercase;line-height:1.5;margin:2.6rem 0 1.2rem;
 }
 #quarto-content main h2::before,#quarto-content .content h2::before {
- content:""!important;display:block!important;width:26px;height:2px;background:var(--accent);margin-bottom:.65rem;
+ content:""!important;display:block!important;width:26px;height:2px;background:#8DAFC4;margin-bottom:.65rem;
 }
-/* Homepage: only the name and portrait, with one circle on the name. */
+#quarto-content main h2::after,#quarto-content .content h2::after {content:none!important;display:none!important}
 #quarto-content .hero {max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding:3.2rem 1rem 2rem}
-#quarto-content .hero h1 {font-size:clamp(2.6rem,5.4vw,4.6rem)!important;font-weight:500!important;text-transform:none!important;letter-spacing:-.075em!important;line-height:1.08;margin:0 0 2rem}
-#quarto-content .hero h1::after {content:""!important;display:inline-block!important;width:.12em;height:.12em;border-radius:50%;background:var(--accent);margin-left:.12em;vertical-align:middle;transform:translateY(.09em)}
-#quarto-content .hero .signature-dot {display:none!important}
-.affiliation {border-top:1px solid var(--line);padding:12px 0}.affiliation .role{font-size:.9rem}.affiliation a{font-size:.86rem}
-.portrait {background:#D9DFDF;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
+#quarto-content .hero h1 {
+ font-family:Manrope,Inter,sans-serif!important;font-size:clamp(1.6rem,3.1vw,3rem)!important;
+ font-weight:500!important;text-transform:none!important;letter-spacing:-.05em!important;
+ line-height:1.15;margin:0 0 2rem;white-space:nowrap;
+}
+/* Homepage accent is a real element inside the heading, not a pseudo-element. */
+#quarto-content .hero h1::after {content:none!important;display:none!important}
+#quarto-content .hero h1 .name-dot {display:inline-block;width:.13em;height:.13em;border-radius:50%;background:#8DAFC4;margin-left:.055em;vertical-align:.1em}
+.affiliation{border-top:1px solid var(--line);padding:12px 0}.affiliation .role{font-size:.9rem}.affiliation a{font-size:.86rem}
+.portrait{background:#D9DFDF;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
 .portrait img{display:block;width:100%;max-height:520px;object-fit:cover}
 .cv-link{display:inline-block;margin-top:1rem;font-weight:600}
 .profile-links{display:flex;flex-wrap:wrap;gap:.6rem 1.1rem;font-size:.86rem;margin:1.6rem 0}
-.entry{border-top:1px solid var(--line);padding:1.3rem 0}
-.entry h3{font-size:1.1rem;font-weight:600;letter-spacing:-.025em;text-transform:none;margin:.1rem 0 .45rem;line-height:1.4}
+.entry{border-top:1px solid var(--line);padding:1.3rem 0}.entry h3{font-size:1.1rem;font-weight:600;letter-spacing:-.025em;margin:.1rem 0 .45rem;line-height:1.4}
 .meta,.note,.section-note{font-size:.88rem;color:var(--secondary)!important}.note{margin-top:.75rem;line-height:1.65}
 .resource-links{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;font-size:.88rem;margin-top:.7rem}
 details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--link)}.grants-list li{margin-bottom:1rem}
 .page-footer{border-top:1px solid var(--line);font-size:.82rem}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;white-space:normal;gap:.6rem}
-@media(max-width:700px){#quarto-content .hero{grid-template-columns:1fr;padding-top:1.5rem}#quarto-content .hero h1{font-size:clamp(2.1rem,9vw,3rem)!important}.portrait{max-width:350px}#quarto-content .quarto-title h1,#quarto-content h1.title{letter-spacing:.045em!important}}
-
-/* Final homepage refinement: single-line mixed-case name, no forced break. */
-#quarto-content .hero h1 {
-  text-transform: none !important;
-  white-space: nowrap;
-  font-size: clamp(1.55rem, 3.5vw, 3.15rem) !important;
-  letter-spacing: -.055em !important;
-  font-weight: 500 !important;
-}
-@media (max-width: 650px) {
-  #quarto-content .hero h1 {
-    white-space: normal;
-    font-size: clamp(1.65rem, 6.5vw, 2.5rem) !important;
-    overflow-wrap: normal;
-  }
-}
+@media(max-width:700px){#quarto-content .hero{grid-template-columns:1fr;padding-top:1.5rem}#quarto-content .hero h1{font-size:clamp(1.55rem,5.8vw,2.3rem)!important;white-space:normal}.portrait{max-width:350px}}
