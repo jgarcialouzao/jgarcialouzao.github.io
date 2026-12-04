@@ -9,7 +9,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jdeveco.2026.103821">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
+<div class="note"><strong>Research materials:</strong> Appendix, <a href="https://bse.eu/research/labor-market-competition-and-inequality">BSE Working Paper no. 1570</a></div>. <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div> · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
 
 :::
 
