@@ -1,78 +1,136 @@
 ---
 title: "Publications"
-description: "Peer-reviewed research and selected working papers"
 ---
 
-## Journal articles
+::: {.entry}
+### Labor Market Competition and Inequality
 
-### 2026
+<div class="meta">With Alessandro Ruggieri<br><em>Journal of Development Economics, 183, 103821 (2026)</em> · DOI: 10.1016/j.jdeveco.2026.103821</div>
 
-**Labor Market Competition and Inequality**  
-Jose Garcia-Louzao and Alessandro Ruggieri. *Journal of Development Economics*, 103821.  
-[DOI](https://doi.org/10.1016/j.jdeveco.2026.103821)
+<div class="resource-links"><a href="https://doi.org/10.1016/j.jdeveco.2026.103821">Published paper ↗</a></div>
 
-**Earnings Inequality and Risk over Two Decades of Economic Development in Lithuania**  
-Jose Garcia-Louzao and Linas Tarasonis. *Journal of Macroeconomics*, 103775.  
-[DOI](https://doi.org/10.1016/j.jmacro.2026.103775)
+<div class="note"><strong>Additional materials:</strong> Appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt; VoxEU</div>
 
-**The Earnings Distribution in Lithuania: The Role of the Minimum Wage**  
-Nerijus Černiauskas and Jose Garcia-Louzao. *Journal of Economic Inequality*, 24(2), 487–507.  
-[DOI](https://doi.org/10.1007/s10888-025-09692-7)
+:::
 
-### 2025
+::: {.entry}
+### Earnings Inequality and Risk over Two Decades of Economic Development in Lithuania
 
-**Employee-Owned Firms and the Careers of Young Workers**  
-Gabriel Burdin and Jose Garcia-Louzao. *Labour Economics*, 95, 102686.  
-[DOI](https://doi.org/10.1016/j.labeco.2025.102686)
+<div class="meta">With Linas Tarasonis<br><em>Journal of Macroeconomics, 89, 103375 (2026)</em> · DOI: 10.1016/j.jmacro.2026.103775</div>
 
-**Women's Voice at Work and Family-Friendly Firms**  
-Jose Garcia-Louzao and Rubén Pérez-Sanz. *SERIEs*, 16(3), 699–717.
+<div class="resource-links"><a href="https://doi.org/10.1016/j.jmacro.2026.103775">Published paper ↗</a></div>
 
-**The Public-Private Sector Wage Gap in Lithuania: Evidence from Social Security Data**  
-Jose Garcia-Louzao and Karolina Jonuškaitė. *Baltic Journal of Economics*, 25(1), 72–87.  
-[DOI](https://doi.org/10.1080/1406099X.2025.2475593)
+<div class="note"><strong>Additional materials:</strong> Working paper; GRID Database. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt</div>
 
-**The Dynamics of Product and Labor Market Power: Evidence from Lithuania**  
-Zehui Ding, Jose Garcia-Louzao, and Valentin Jouvanceau. *Economics of Transition and Institutional Change*, 33(1), 165–194.  
-[DOI](https://doi.org/10.1111/ecot.12427)
+:::
 
-### 2024
+::: {.entry}
+### The Earnings Distribution in Lithuania: The Role of the Minimum Wage
 
-**Coworker Networks and the Labor Market Outcomes of Displaced Workers: Evidence from Portugal**  
-Jose Garcia-Louzao and Marta Silva. *Industrial Relations*, 63(3), 389–413.  
-[DOI](https://doi.org/10.1111/irel.12348)
+<div class="meta">With Nerijus Černiauskas<br><em>Journal of Economic Inequality, 24, 487–507 (2026)</em> · DOI: 10.1007/s10888-025-09692-7</div>
 
-### 2023
+<div class="resource-links"><a href="https://doi.org/10.1007/s10888-025-09692-7">Published paper ↗</a></div>
 
-**Dual Returns to Experience**  
-Jose Garcia-Louzao, Laura Hospido, and Alessandro Ruggieri. *Labour Economics*, 80, 102290.  
-[DOI](https://doi.org/10.1016/j.labeco.2022.102290)
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt</div>
 
-**Wage and Employment Impact of Minimum Wage: Evidence from Lithuania**  
-Jose Garcia-Louzao and Linas Tarasonis. *Journal of Comparative Economics*, 51(2), 592–609.  
-[DOI](https://doi.org/10.1016/j.jce.2022.12.002)
+:::
 
-**Productivity-Enhancing Reallocation during the Great Recession: Evidence from Lithuania**  
-Jose Garcia-Louzao and Linas Tarasonis. *Oxford Economic Papers*, 75(3), 729–749.  
-[DOI](https://doi.org/10.1093/oep/gpac032)
+::: {.entry}
+### Women's Voice at Work and Family-Friendly Firms
 
-**Wage Growth in Lithuania from 2008 to 2020: Observed Drivers and Underlying Shocks**  
-Jose Garcia-Louzao and Valentin Jouvanceau. *Baltic Journal of Economics*, 23(2), 117–141.  
-[DOI](https://doi.org/10.1080/1406099X.2023.2254488)
+<div class="meta">With Ruben Perez-Sanz<br><em>SERIEs, 16, 699–717 (2025)</em> · DOI: 10.1007/s13209-025-00323-y</div>
 
-### 2022 and earlier
+<div class="resource-links"><a href="https://doi.org/10.1007/s13209-025-00323-y">Published paper ↗</a></div>
 
-**Workers' Job Mobility in Response to Severance Pay Generosity**  
-Jose Garcia-Louzao. *Labour Economics*, 75, 102143 (2022).  
-[DOI](https://doi.org/10.1016/j.labeco.2022.102143)
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
 
-**Employment and Wages over the Business Cycle in Worker-Owned Firms: Evidence from Spain**  
-Jose Garcia-Louzao. *British Journal of Industrial Relations*, 59, 418–443 (2021).  
-[DOI](https://doi.org/10.1111/bjir.12559)
+:::
 
-**A First Glance at the Minimum Wage Incidence in Lithuania Using Social Security Data**  
-Jose Garcia-Louzao and Linas Tarasonis. *Ekonomika*, 100(1), 31–53 (2021).
+::: {.entry}
+### Employee-Owned Firms and the Careers of Young Workers
 
-## Full profiles
+<div class="meta">With Gabriel Burdin<br><em>Labour Economics, 95, 102686 (2025)</em> · DOI: 10.1016/j.labeco.2025.102686</div>
 
-For the most current list, see [Google Scholar](https://scholar.google.com/citations?user=FEwncBcAAAAJ&hl=en), [ORCID](https://orcid.org/0000-0002-2211-1401), and the [Bank of Lithuania publication profile](https://www.lb.lt/en/reviews-and-publications/author.Jose+Garcia-Louzao).
+<div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2025.102686">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Funded by Rutgers Institute for the Study of Employee Ownership and Profit Sharing; IZA World of Labor; Nada es Gratis</div>
+
+:::
+
+::: {.entry}
+### The Dynamics of Product and Labor Market Power: Evidence from Lithuania
+
+<div class="meta">With Ziran Ding and Valentin Jouvanceau<br><em>Economics of Transition and Institutional Change, 33(1), 165–194 (2025)</em> · DOI: 10.1111/ecot.12427</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1111/ecot.12427">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> VoxEU</div>
+
+:::
+
+::: {.entry}
+### Coworker Networks and the Labor Market Outcomes of Displaced Workers: Evidence from Portugal
+
+<div class="meta">With Marta Silva<br><em>Industrial Relations: A Journal of Economy and Society, 63(3), 389–413 (2024)</em> · DOI: 10.1111/irel.12348</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1111/irel.12348">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt; LRT.lt; VU Science; BdP Economics in a Picture; Portuguese Economy Research Report</div>
+
+:::
+
+::: {.entry}
+### Wage and Employment Impact of Minimum Wage: Evidence from Lithuania
+
+<div class="meta">With Linas Tarasonis<br><em>Journal of Comparative Economics, 51(2), 592–609 (2023)</em> · DOI: 10.1016/j.jce.2022.12.002</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1016/j.jce.2022.12.002">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt; Nada es Gratis; LB Newsletter; Lithuanian Economic Review</div>
+
+:::
+
+::: {.entry}
+### Dual Returns to Experience
+
+<div class="meta">With Laura Hospido and Alessandro Ruggieri<br><em>Labour Economics, 80, 102290 (2023)</em> · DOI: 10.1016/j.labeco.2022.102290</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102290">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Lluis Fina Prize runner-up; BdE Research Feature; El Confidencial</div>
+
+:::
+
+::: {.entry}
+### Productivity-Enhancing Reallocation during the Great Recession: Evidence from Lithuania
+
+<div class="meta">With Linas Tarasonis<br><em>Oxford Economic Papers, 75(3), 729–749 (2023)</em> · DOI: 10.1093/oep/gpac032</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1093/oep/gpac032">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> LB Newsletter</div>
+
+:::
+
+::: {.entry}
+### Workers' Job Mobility in Response to Severance Pay Generosity
+
+<div class="meta"><em>Labour Economics, 75, 102143 (2022)</em> · DOI: 10.1016/j.labeco.2022.102143</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102143">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Luis Toharia Grant; Galileo Magazine</div>
+
+:::
+
+::: {.entry}
+### Employment and Wages over the Business Cycle in Worker-Owned Firms: Evidence from Spain
+
+<div class="meta"><em>British Journal of Industrial Relations, 59, 418–443 (2021)</em> · DOI: 10.1111/bjir.12559</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1111/bjir.12559">Published paper ↗</a></div>
+
+<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
+
+:::
+

@@ -1,38 +1,46 @@
 ---
-title: "Current Research"
-description: "Ongoing projects and research agenda"
+title: "Research"
 ---
 
-This page is intentionally selective. It highlights active projects rather than duplicating the publication record.
+## Research in progress
 
-::: {.callout-note}
-## Complete before publishing
-Replace the examples below with genuinely active projects, confirmed coauthors, and public paper or slide links. The blocks can be copied for additional projects.
+::: {.entry}
+### The Graying Job Ladder: The Role of Ageing for Reallocation and Growth
+
+<div class="meta">With OECD LinkEED 2.0 Team · In progress</div>
+
 :::
 
-## Firms, workers, and labor-market institutions
+<details class="team"><summary>View OECD LinkEED 2.0 research team</summary><p>Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barreto, Felipe Bento Caires, Lucas Chen, Dogan Gülümser, Salvatore Lattanzio, Benjamin Lochner, Stefano Lombardi, Tahsin Mehdi, Jordy Meekes, Balázs Muraközy, Marco G. Palladino, Kjell Salvanes, Oskar Nordström Skans, Rune Vejlin, and Wouter Zwysen</p></details>
 
-### Project title
-*with Coauthor Name*
+::: {.entry}
+### Firms and Assortative Mating: Where You Work and Who You Marry
 
-Two or three sentences explaining the economic question, identification strategy, data, and expected contribution.
+<div class="meta">With Nezih Guner and Alessandro Ruggieri · In progress</div>
 
-**Status:** Work in progress
+:::
 
-## Wage dynamics and inequality
+::: {.entry}
+### Where Careers Begin: Firm Types and the Gender Wage Gap
 
-### Project title
-*with Coauthor Name*
+<div class="meta">With Pia Heckl and Sofija Volungevičiūtė · In progress</div>
 
-A short, nontechnical account of the question and why it matters. Add links only when materials are ready to circulate.
+:::
 
-**Status:** Work in progress
+::: {.entry}
+### Parental Leave Design and Mothers' Leave Responses
 
-## Structural change and policy
+<div class="meta">With Julius Ilciukas and Linas Tarasonis · In progress</div>
 
-### Project title
-*with Coauthor Name*
+:::
 
-Describe the project, emphasizing the economic mechanism and policy relevance rather than presenting a full abstract.
+::: {.entry}
+### Introducing Flexicurity: Labor Market Effects of an Unemployment Insurance Reform and Severance Pay
 
-**Status:** Work in progress
+<div class="meta">With Eliana Coschignano, Jonas Jessen, Robin Jessen, and Linas Tarasonis · In progress</div>
+
+:::
+
+## Working papers
+
+Working-paper versions associated with published research are noted on the [Publications](publications.qmd) page. Links will be added when their exact URLs are verified.

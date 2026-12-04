@@ -13,7 +13,7 @@ page-layout: full
 :::
 ::: {.affiliation}
 <div class="role">Associate Professor</div>
-<a href="https://www.vu.lt/en/">Vilnius University ↗</a> · <a href="https://mokslininkai.vu.lt/en/researchers/jose-garcia-louzao">Research profile ↗</a>
+<a href="https://www.vu.lt/en/">Vilnius University ↗</a>
 :::
 ::: {.affiliation}
 <div class="role">Research Affiliate</div>
@@ -32,67 +32,3 @@ page-layout: full
 <img src="portrait.jpg" alt="Professional portrait" loading="eager">
 :::
 :::
-
-## Academic & Professional Service
-
-::: {.entry}
-**Member, Economics Doctoral Committee**  
-<span class="meta">Vilnius University · 2026–present</span>
-:::
-::: {.entry}
-**Editorial Board Member**  
-<span class="meta">Baltic Journal of Economics · 2024–present</span>
-:::
-
-<details><summary>Conference committees</summary>
-
-- 8th Annual Baltic Economic Conference (2028, forthcoming)
-- 14th CompNet Annual Conference (2025)
-- 7th Annual Baltic Economic Conference (2025)
-- 11th Search and Matching Network Conference (2025)
-- GRAPE Gender Gaps Conference (2021)
-- 4th Barcelona GSE PhD Jamboree (2017)
-- 34th Symposium of the Spanish Economic Association (2012)
-
-</details>
-
-<details><summary>Referee service</summary>
-
-The Economic Journal; Labour Economics; Journal of Macroeconomics; Industrial Relations; Journal of Industry, Competition and Trade; De Economist; Economic Systems; Portuguese Economic Journal; Baltic Economic Journal; Annals of Public and Cooperative Economics.
-
-</details>
-
-## Grants & Fellowships
-
-::: {.entry}
-**Spanish Ministry of Science and Innovation** · 2025–2029  
-<span class="meta">PID2024-162349NB-I00 · PIs: Ana Rute Cardoso and Cristina Belles Obrero</span>
-:::
-::: {.entry}
-**OPUS 22, Polish National Science Center** · 2023–2025  
-<span class="meta">2021/43/B/HS4/03241 · PI: Lucas van der Velde</span>
-:::
-::: {.entry}
-**Portuguese Foundation for Science and Technology** · 2023–2025  
-<span class="meta">2022-01269-PTDC · PI: Ana Rute Cardoso</span>
-:::
-::: {.entry}
-**Rutgers Institute for the Study of Employee Ownership and Profit Sharing Research Fellowship** · 2021–2022  
-<span class="meta">With Gabriel Burdin</span>
-:::
-::: {.entry}
-**DAINA Polish–Lithuanian Funding Initiative** · 2021  
-<span class="meta">S-LL-19-3 · PI: Linas Tarasonis</span>
-:::
-::: {.entry}
-**Fundació Bancària La Caixa PhD Fellowship** · 2015–2019  
-<span class="meta">LCF/BQ/DE15/1036001</span>
-:::
-
-## Contact
-
-- Lietuvos Bankas: [jgarcialouzao@lb.lt](mailto:jgarcialouzao@lb.lt)
-- Vilnius University: [jose.garcia-louzao@evaf.vu.lt](mailto:jose.garcia-louzao@evaf.vu.lt)
-- [Vilnius University research profile](https://mokslininkai.vu.lt/en/researchers/jose-garcia-louzao)
-
-[Teaching information](teaching.qmd)

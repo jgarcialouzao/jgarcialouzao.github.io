@@ -1,37 +1,76 @@
 ---
-title: "Policy Work"
-description: "Selected applied research and policy analysis"
+title: "Policy"
 ---
 
-My policy work uses administrative microdata, applied econometrics, and quantitative models to inform labor-market, income, and social-policy decisions in Lithuania.
+::: {.entry}
+### Lithuania's Fertility Challenge: Trends and Policy Options
 
-## Pensions
+<div class="meta">With Federica Brenna and Stefan Girstmair<br>Lietuvos Bankas Occasional Paper No. 63/2026</div>
 
-### Reform of Lithuania's second-pillar pension system
+<div class="note">Media: LRT.lt; Delfi.lt; Bernardinai.lt; LB Ekonomikos ir finansų pulsas<br>Document links pending verification.</div>
 
-An ex-ante assessment of proposals to allow withdrawals from second-pillar pension funds, combining medium-term macroeconomic scenarios with a long-term analysis of replacement rates and participant outcomes.
+:::
 
-**With:** Karolis Bielskis, Federica Brenna, Stefan Girstmair, and Anup Mulay  
-[Bank of Lithuania Occasional Paper 57/2025](https://www.lb.lt/en/publications/no-57-an-ex-ante-assessment-of-the-proposal-to-reform-the-second-pillar-of-the-lithuanian-pension-system)
+::: {.entry}
+### Changes in the Lithuanian Labor Market: The Growing Role of Migration
 
-## Earnings inequality and risk
+<div class="meta">With Linas Tarasonis<br>Lithuanian Economic Review, Box 5; Lietuvos Ekonomikos Apžvalga, 5 intarpas</div>
 
-### Two decades of economic development in Lithuania
+<div class="note">Document links pending verification.</div>
 
-Evidence from social-security records on the evolution of earnings inequality, mobility, volatility, and exposure to aggregate economic growth across the permanent-income distribution.
+:::
 
-**With:** Linas Tarasonis  
-[Bank of Lithuania Working Paper 131/2025](https://www.lb.lt/en/publications/earnings-inequality-and-risk-over-two-decades-of-economic-development-in-lithuania)
+::: {.entry}
+### Drivers of Wage Growth in Lithuania between 2015 and 2025
 
-## Wage setting and labor-market institutions
+<div class="meta">Lithuanian Economic Review, Box 4; Lietuvos Ekonomikos Apžvalga, 4 intarpas</div>
 
-Selected work evaluates minimum-wage incidence, wage and employment effects, public-private wage differences, wage-growth drivers, and the interaction between product- and labor-market power.
+<div class="note">Document links pending verification.</div>
 
-- Minimum-wage effects on earnings and employment
-- The public-private sector wage gap
-- Product and labor-market power
-- Wage-growth drivers and underlying shocks
+:::
 
-## Policy principle
+::: {.entry}
+### An Ex-Ante Assessment of the Proposal to Reform the Second Pillar of the Lithuanian Pension System
 
-The aim is not merely to describe outcomes, but to separate worker, employer, institutional, and aggregate forces sufficiently well to support credible policy choices.
+<div class="meta">With Karolis Bielskis, Federica Brenna, Stefan Girstmair, and Anup Mulay<br>Lietuvos Bankas Occasional Paper No. 57/2025</div>
+
+<div class="note">Document links pending verification.</div>
+
+:::
+
+::: {.entry}
+### The Public-Private Sector Wage Gap in Lithuania: Evidence from Social Security Data
+
+<div class="meta">With Karolina Jonuškaitė<br>Baltic Journal of Economics; Lietuvos Bankas Discussion Paper No. 40/2025</div>
+
+<div class="note">Document links pending verification.</div>
+
+:::
+
+::: {.entry}
+### Wage Growth in Lithuania between 2008 and 2020: Observed Drivers and Underlying Shocks
+
+<div class="meta">With Valentin Jouvanceau<br>Baltic Journal of Economics; Lietuvos Bankas Occasional Paper No. 44/2023</div>
+
+<div class="note">Document links pending verification.</div>
+
+:::
+
+::: {.entry}
+### Beyond the Traditional Unemployment Rate during Covid-19 in Lithuania
+
+<div class="meta">With Kristijonas Vėlyvis<br>Lietuvos Bankas Occasional Paper No. 40/2021</div>
+
+<div class="note">Document links pending verification.</div>
+
+:::
+
+::: {.entry}
+### A First Glance at the Minimum Wage Incidence in Lithuania Using Social Security Data
+
+<div class="meta">With Linas Tarasonis<br>Ekonomika: The Journal of Vilnius University; Lietuvos Bankas Discussion Paper No. 23/2020</div>
+
+<div class="note">Document links pending verification.</div>
+
+:::
+

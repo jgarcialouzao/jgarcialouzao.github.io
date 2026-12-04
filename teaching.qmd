@@ -1,12 +1,5 @@
 ---
 title: "Teaching"
-listing: false
 ---
 
-This page exists but is intentionally hidden from the site navigation.
-
-## Applied Microeconomics
-
-Vilnius University, Quantitative Economics program.
-
-_Add teaching philosophy, course materials, syllabi, or student resources here when you decide to publish this page._
+Teaching information will be added when available. This page is intentionally not in the main navigation.

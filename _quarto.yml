@@ -2,24 +2,27 @@ project:
   type: website
   output-dir: _site
 website:
-  title: "Jose Garcia-Louzao"
+  title: Jose Garcia-Louzao
   site-url: https://jgarcialouzao.github.io
   navbar:
-    title: "Jose Garcia-Louzao"
+    title: Jose Garcia-Louzao
     left:
-      - text: About
-        href: index.qmd
-      - text: Publications
-        href: publications.qmd
-      - text: Research
-        href: projects.qmd
-      - text: Policy
-        href: policy.qmd
-      - text: Media
-        href: media.qmd
+    - text: Home
+      href: index.qmd
+    - text: About
+      href: about.qmd
+    - text: Publications
+      href: publications.qmd
+    - text: Research
+      href: projects.qmd
+    - text: Policy
+      href: policy.qmd
+    - text: Media
+      href: media.qmd
   page-footer:
-    left: "Jose Garcia-Louzao · Vilnius, Lithuania"
-    right: "[Google Scholar](https://scholar.google.com/citations?user=FEwncBcAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-2211-1401) · [LinkedIn](https://www.linkedin.com/in/garcialouzao/) · [Email](mailto:jgarcialouzao@lb.lt)"
+    left: Jose Garcia-Louzao · Vilnius, Lithuania
+    right: '[Google Scholar](https://scholar.google.com/citations?user=FEwncBcAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-2211-1401) · [LinkedIn](https://www.linkedin.com/in/garcialouzao/)
+      · [Email](mailto:jgarcialouzao@lb.lt)'
 format:
   html:
     theme: cosmo
@@ -27,4 +30,6 @@ format:
     toc: false
     link-external-newwindow: true
     include-in-header:
-      text: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">'
+      text: <style>.page-footer .nav-footer, .page-footer .nav-footer-right {flex-wrap:wrap;gap:.6rem;white-space:normal} .grants-list li {margin-bottom:1rem}</style><link
+        rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
