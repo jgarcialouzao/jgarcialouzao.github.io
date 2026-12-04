@@ -4,7 +4,10 @@ title: "About"
 
 I am Head of the Applied Macroeconomics Research Division at [Lietuvos Bankas](https://www.lb.lt/en) and Associate Professor at [Vilnius University](https://www.vu.lt/en/). I am also a Research Affiliate of the [CESifo Research Network](https://www.cesifo.org/) and a member of the OECD LinkEED 2.0 Network.
 
-[Curriculum vitae ↗](https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9) · [Vilnius University research profile ↗](https://mokslininkai.vu.lt/en/researchers/jose-garcia-louzao)
+[Curriculum vitae ↗](https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9)
+
+**Institutional profiles**  
+[Lietuvos Bankas · Staff profile ↗](https://www.lb.lt/en/jose-garcia-louzao-perez-phd) · [Vilnius University · Researcher profile ↗](https://mokslininkai.vu.lt/en/researchers/jose-garcia-louzao) · [CESifo · Research Network profile ↗](https://www.ifo.de/en/cesifo/network-member/garcia-louzao-jose)
 
 ## Academic & Professional Service
 
@@ -54,6 +57,5 @@ The Economic Journal; Labour Economics; Journal of Macroeconomics; Industrial Re
 
 - Lietuvos Bankas: [jgarcialouzao@lb.lt](mailto:jgarcialouzao@lb.lt)
 - Vilnius University: [jose.garcia-louzao@evaf.vu.lt](mailto:jose.garcia-louzao@evaf.vu.lt)
-- [Vilnius University research profile](https://mokslininkai.vu.lt/en/researchers/jose-garcia-louzao)
 
 [Teaching information](teaching.qmd)
