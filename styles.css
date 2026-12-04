@@ -54,3 +54,31 @@ body #quarto-content .content h2:not(.no-dot)::after {
   content:"."; color:var(--nordic-dot)!important; font-weight:600;
   display:inline; margin-left:.025em;
 }
+
+
+/* No automatic dot on homepage */
+body:has(.hero) .quarto-title h1::after,
+body:has(.hero) h1.title::after {
+  content: none !important;
+}
+
+/* Nordic blue rounded dots */
+:root {
+  --nordic-dot: #8DAFC4;
+}
+
+/* Homepage dot */
+.signature-dot {
+  color: var(--nordic-dot) !important;
+  font-family: Arial, sans-serif !important;
+  font-weight: 700;
+}
+
+/* Dots on page and section headings */
+.quarto-title h1::after,
+h1.title::after,
+main h2::after {
+  color: var(--nordic-dot) !important;
+  font-family: Arial, sans-serif !important;
+  font-weight: 700;
+}
