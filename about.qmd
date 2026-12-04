@@ -14,18 +14,6 @@ I am Head of the Applied Macroeconomics Research Division at [Lietuvos Bankas](h
 - Lietuvos Bankas: [jgarcialouzao@lb.lt](mailto:jgarcialouzao@lb.lt)
 - Vilnius University: [jose.garcia-louzao@evaf.vu.lt](mailto:jose.garcia-louzao@evaf.vu.lt)
 
-## Academic & Professional Service
-
-::: {.entry}
-**Editorial Board Member**  
-<span class="meta">Baltic Journal of Economics · 2024–present</span>
-:::
-
-::: {.entry}
-**Member, Economics Doctoral Committee**  
-<span class="meta">Vilnius University · 2026–present</span>
-:::
-
 ## Grants & Fellowships
 <details>
 <summary>View grants and fellowships (6)</summary>
@@ -39,6 +27,17 @@ I am Head of the Applied Macroeconomics Research Division at [Lietuvos Bankas](h
 </ul>
 </details>
 
+## Academic & Professional Service
+
+::: {.entry}
+**Editorial Board Member**  
+<span class="meta">Baltic Journal of Economics · 2024–present</span>
+:::
+
+::: {.entry}
+**Member, Economics Doctoral Committee**  
+<span class="meta">Vilnius University · 2026–present</span>
+:::
 
 <details>
 <summary>Conference committees</summary>
