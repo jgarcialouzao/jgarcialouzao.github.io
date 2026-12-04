@@ -53,7 +53,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2025.102686">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong> Research funding: The Rutgers Institute for the Study of Employee Ownership and Profit Sharing.</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/coopscareers_le2025">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537125000132-mmc1.pdf">Online Appendix</a> · CESifo Working Paper No. 11632</a> <br><strong>Media and summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong> Research funding: <a href="https://smlr.rutgers.edu/faculty-research-engagement/institute-study-employee-ownership-and-profit-sharing/rutgers-smlr-2021-2022-fellows">The Rutgers Institute for the Study of Employee Ownership and Profit Sharing</a></div>
 
 :::
 
