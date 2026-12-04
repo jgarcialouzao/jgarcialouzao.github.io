@@ -1,59 +1,13 @@
-/* Consolidated Nordic editorial theme. Replace the previous styles.css entirely. */
-:root { --paper:#F3F1EB; --navy:#213B59; --secondary:#687F91; --link:#355F82; --accent:#8DAFC4; --line:#D3D8D5; }
-html,body,body.quarto-light,#quarto-content,#quarto-content main,#quarto-content .content,#quarto-header,.navbar,.navbar-collapse,.quarto-title-banner,.quarto-title-block,.page-footer,.nav-footer,footer { background-color:var(--paper)!important; color:var(--navy)!important; }
-html {color-scheme:light}
-body {font-family:Inter,'Segoe UI',sans-serif;font-size:15px;line-height:1.75}
-h1,h2,h3,.navbar-brand {font-family:Manrope,Inter,'Segoe UI',sans-serif;color:var(--navy)!important}
-a,a:visited {color:var(--link)!important;text-underline-offset:4px} a:hover{color:var(--navy)!important}
-.navbar {border-bottom:1px solid var(--line)} .navbar-brand {font-weight:600;letter-spacing:-.035em}
-.navbar-nav .nav-link {font-size:.82rem;letter-spacing:.055em;text-transform:uppercase;color:var(--navy)!important}
-#quarto-content .content {max-width:960px}
-/* Typography: no forced uppercase on the homepage. */
-#quarto-content .quarto-title h1, #quarto-content h1.title {
- font-family:Manrope,Inter,sans-serif;font-size:clamp(1.65rem,3.2vw,2.2rem)!important;
- font-weight:600!important;letter-spacing:.04em!important;text-transform:uppercase;line-height:1.25;
-}
-/* Main page title dot, very close to the final letter. */
-#quarto-content .quarto-title h1::after,#quarto-content h1.title::after {
- content:""!important;display:inline-block!important;width:.14em;height:.14em;
- border-radius:50%;background:#8DAFC4;margin-left:.06em;vertical-align:.1em;
-}
-#quarto-content main h2,#quarto-content .content h2 {
- font-size:1.05rem!important;font-weight:600!important;letter-spacing:.08em!important;
- text-transform:uppercase;line-height:1.5;margin:2.6rem 0 1.2rem;
-}
-#quarto-content main h2::before,#quarto-content .content h2::before {
- content:""!important;display:block!important;width:26px;height:2px;background:#8DAFC4;margin-bottom:.65rem;
-}
-#quarto-content main h2::after,#quarto-content .content h2::after {content:none!important;display:none!important}
-#quarto-content .hero {max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding:3.2rem 1rem 2rem}
-
-.affiliation{border-top:1px solid var(--line);padding:12px 0}.affiliation .role{font-size:.9rem}.affiliation a{font-size:.86rem}
-.portrait{background:#D9DFDF;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
-.portrait img{display:block;width:100%;max-height:520px;object-fit:cover}
-.cv-link{display:inline-block;margin-top:1rem;font-weight:600}
-.profile-links{display:flex;flex-wrap:wrap;gap:.6rem 1.1rem;font-size:.86rem;margin:1.6rem 0}
-.entry{border-top:1px solid var(--line);padding:1.3rem 0}.entry h3{font-size:1.1rem;font-weight:600;letter-spacing:-.025em;margin:.1rem 0 .45rem;line-height:1.4}
-.meta,.note,.section-note{font-size:.88rem;color:var(--secondary)!important}.note{margin-top:.75rem;line-height:1.65}
-.resource-links{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;font-size:.88rem;margin-top:.7rem}
-details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--link)}.grants-list li{margin-bottom:1rem}
-.page-footer{border-top:1px solid var(--line);font-size:.82rem}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;white-space:normal;gap:.6rem}
-
-/* Homepage name uses a dedicated class, not h1: no Quarto heading transforms. */
-.hero .name-dot {
-  display: inline-block !important;
-  width: 7px !important;
-  height: 7px !important;
-  border-radius: 50% !important;
-  background-color: #8DAFC4 !important;
-  margin-left: 5px !important;
-
-  position: relative !important;
-  top: 3px !important;
-}
-@media(max-width:700px){
-  .hero {grid-template-columns:1fr !important;padding-top:1.5rem;}
-  .hero .name-heading {font-size:clamp(1.45rem,5.4vw,2.15rem) !important;}
-  .portrait {max-width:350px;}
-}
-
+:root{--paper:#F3F1EB;--navy:#213B59;--blue:#355F82;--accent:#8DAFC4;--muted:#687F91;--line:#D3D8D5}
+html,body,body.quarto-light,#quarto-content,#quarto-content main,#quarto-header,.navbar,.navbar-collapse,.page-footer,.nav-footer,footer{background:var(--paper)!important;color:var(--navy)!important}
+body{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.75}a,a:visited{color:var(--blue)!important;text-underline-offset:4px}a:hover{color:var(--navy)!important}
+.navbar{border-bottom:1px solid var(--line)}.navbar-brand{font-family:Manrope,Inter,sans-serif;font-weight:600;letter-spacing:-.035em;color:var(--navy)!important}.navbar-nav .nav-link{font-size:.82rem;letter-spacing:.055em;text-transform:uppercase;color:var(--navy)!important}
+.accent-letter{color:var(--accent)!important}.page-heading{font-family:Manrope,Inter,sans-serif;color:var(--navy);font-size:clamp(1.7rem,3vw,2.3rem);font-weight:600;letter-spacing:.075em;line-height:1.2;margin:2.5rem 0}
+#quarto-content h1::before,#quarto-content h1::after,#quarto-content h2::before,#quarto-content h2::after{content:none!important;display:none!important}
+#quarto-content h2{font-family:Manrope,Inter,sans-serif;color:var(--navy)!important;font-size:1.05rem;font-weight:600;letter-spacing:.075em;text-transform:uppercase;margin:2.8rem 0 1.2rem}
+.hero{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);gap:clamp(2.5rem,6vw,6rem);align-items:center;padding:4rem 1rem 3rem}.hero-text{min-width:0}.name-heading{font-family:Manrope,Inter,sans-serif;font-size:clamp(2.2rem,4.1vw,3.8rem);font-weight:500;letter-spacing:-.055em;line-height:1.08;color:var(--navy);margin:0 0 2.3rem;white-space:nowrap}
+.affiliation{border-top:1px solid var(--line);padding:.8rem 0}.affiliation .role{font-size:.92rem;color:var(--navy);margin-bottom:.1rem}.affiliation a{font-size:.86rem}.portrait{width:100%;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}.portrait img{display:block;width:100%;height:auto;max-height:500px;object-fit:cover}.cv-link{display:inline-block;margin-top:1.3rem;font-size:.9rem;font-weight:600}.profile-links{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;margin-top:1.4rem;font-size:.85rem}
+.entry{border-top:1px solid var(--line);padding:1.4rem 0}.entry h3{font-family:Manrope,Inter,sans-serif;font-size:1.1rem;font-weight:600;letter-spacing:-.02em;line-height:1.4;margin:0 0 .45rem;color:var(--navy)}.meta{font-size:.88rem;line-height:1.65;color:var(--muted)!important}.note{font-size:.84rem;line-height:1.65;color:var(--muted)!important;margin-top:.75rem}.resource-links{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin-top:.7rem;font-size:.86rem}
+details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--blue);font-size:.88rem}details.team{border:0!important;padding-top:0!important;margin-top:.6rem!important}details.team p{max-width:760px;font-size:.85rem;line-height:1.8;color:var(--muted)!important}
+.page-footer{border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)!important}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;gap:.6rem;white-space:normal}
+@media(max-width:700px){.hero{grid-template-columns:1fr;gap:2rem;padding-top:2rem}.name-heading{font-size:clamp(1.8rem,8vw,2.6rem);white-space:normal}.portrait{max-width:330px}.page-heading{font-size:1.65rem;letter-spacing:.055em}}
