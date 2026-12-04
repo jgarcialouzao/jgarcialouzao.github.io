@@ -15,3 +15,19 @@ details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;c
 .initial {  color: #213B59 !important;}
 
 .name-light {  color: #8DAFC4 !important;}
+
+
+.team-details {
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  color: #6b7c8f;
+}
+
+.team-details summary {
+  cursor: pointer;
+  color: #6b8ca3;
+}
+
+.team-details[open] summary {
+  margin-bottom: 0.4rem;
+}
