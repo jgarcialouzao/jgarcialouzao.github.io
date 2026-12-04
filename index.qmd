@@ -1,7 +1,10 @@
+
 ---
 title: ""
 page-layout: full
+page-footer: false
 ---
+
 
 ::: {.hero}
 ::: {.hero-text}
