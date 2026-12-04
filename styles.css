@@ -35,3 +35,6 @@ body .navbar,body .entry,body .affiliation,body .page-footer,body details{border
 .team{border-top:0!important;margin-top:-1rem;margin-bottom:1.5rem;padding-left:.4rem}
 .team p{max-width:760px;color:#64788C!important;font-size:.88rem}
 .page-columns .content{max-width:960px}
+
+/* Rounded Nordic accent */
+.hero h1 span{color:#8DAFC4!important} .quarto-title h1::after{content:".";color:#8DAFC4;font-weight:500} .quarto-title h1{letter-spacing:-.055em}
