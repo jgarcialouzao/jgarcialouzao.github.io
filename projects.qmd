@@ -18,7 +18,7 @@ Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barre
 
 <div class="meta">with Nezih Guner and Alessandro Ruggieri · In progress</div>
 
-:::
+::: {.entry}
 
 ### The Labor Market Consequences of Fatal Shocks in Households
 
