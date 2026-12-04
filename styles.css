@@ -47,3 +47,12 @@ details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;c
 .status {
   white-space: nowrap;
 }
+
+
+.initial {
+  color: #213B59 !important;
+}
+
+.name-light {
+  color: #8DAFC4 !important;
+}
