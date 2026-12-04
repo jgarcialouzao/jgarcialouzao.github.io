@@ -86,7 +86,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jce.2022.12.002">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/minwage-lt_jce2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0147596722000889-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4273438#">CESifo Working Paper no. 10064</a> <br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/minwage-lt_jce2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0147596722000889-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4273438#">CESifo Working Paper no. 10064</a> <br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a></div>
 
 :::
 
@@ -108,7 +108,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1093/oep/gpac032">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/productivity-lt_oep2022">Replication Files</a> · <a href="https://www.lb.lt/uploads/publications/docs/28762_625fe7987f358a7a9c904db365fa14de.pdf">LB Working Paper no. 86</a> 
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/productivity-lt_oep2022">Replication Files</a> · <a href="https://www.lb.lt/uploads/publications/docs/28762_625fe7987f358a7a9c904db365fa14de.pdf">LB Working Paper no. 86</a></div> 
 
 :::
 
