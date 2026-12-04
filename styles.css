@@ -31,3 +31,15 @@ details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;c
 .team-details[open] summary {
   margin-bottom: 0.4rem;
 }
+
+.team-details {
+  border: none !important;
+  border-top: none !important;
+  margin-top: 0.25rem;
+  padding-top: 0;
+}
+
+.team-details summary {
+  border: none !important;
+  border-top: none !important;
+}
