@@ -9,7 +9,7 @@ page-layout: full
 
 ::: {.affiliation}
 <div class="role">Head of the Applied Macroeconomics Research Division</div>
-<a href="https://www.lb.lt/en">Lietuvos Bankas ↗</a>
+<a href="https://www.lb.lt/en">Lietuvos bankas ↗</a>
 :::
 ::: {.affiliation}
 <div class="role">Associate Professor</div>
