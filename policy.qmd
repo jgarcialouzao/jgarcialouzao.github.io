@@ -3,74 +3,78 @@ title: "Policy"
 ---
 
 ::: {.entry}
-### Lithuania's Fertility Challenge: Trends and Policy Options
 
-<div class="meta">With Federica Brenna and Stefan Girstmair<br>Lietuvos Bankas Occasional Paper No. 63/2026</div>
+Lithuania's Fertility Challenge: Trends and Policy Options
 
-<div class="note">Media: LRT.lt; Delfi.lt; Bernardinai.lt; LB Ekonomikos ir finansų pulsas<br>Document links pending verification.</div>
+<div class="meta">With Federica Brenna and Stefan Girstmair<br>
+<a href="https://www.lb.lt/en/publications/lithuanias-fertility-challenge-trends-and-policy-options">Lietuvos Bankas Occasional Paper No. 63/2026</a></div>
 
-:::
-
-::: {.entry}
-### Changes in the Lithuanian Labor Market: The Growing Role of Migration
-
-<div class="meta">With Linas Tarasonis<br>Lithuanian Economic Review, Box 5; Lietuvos Ekonomikos Apžvalga, 5 intarpas</div>
-
-<div class="note">Document links pending verification.</div>
+<div class="note">Media and summaries: LRT.lt; Delfi.lt; Bernardinai.lt; LB Ekonomikos ir finansų pulsas</div>
 
 :::
 
 ::: {.entry}
-### Drivers of Wage Growth in Lithuania between 2015 and 2025
 
-<div class="meta">Lithuanian Economic Review, Box 4; Lietuvos Ekonomikos Apžvalga, 4 intarpas</div>
+Changes in the Lithuanian Labor Market: The Growing Role of Migration
 
-<div class="note">Document links pending verification.</div>
-
-:::
-
-::: {.entry}
-### An Ex-Ante Assessment of the Proposal to Reform the Second Pillar of the Lithuanian Pension System
-
-<div class="meta">With Karolis Bielskis, Federica Brenna, Stefan Girstmair, and Anup Mulay<br>Lietuvos Bankas Occasional Paper No. 57/2025</div>
-
-<div class="note">Document links pending verification.</div>
+<div class="meta">With Linas Tarasonis<br>
+<a href="https://www.lb.lt/uploads/publications/docs/68243_69498d35cb9575d98b575d7447135975.pdf">Lithuanian Economic Review, Box 5</a></div>
 
 :::
 
 ::: {.entry}
-### The Public-Private Sector Wage Gap in Lithuania: Evidence from Social Security Data
 
-<div class="meta">With Karolina Jonuškaitė<br>Baltic Journal of Economics; Lietuvos Bankas Discussion Paper No. 40/2025</div>
+Drivers of Wage Growth in Lithuania between 2015 and 2025
 
-<div class="note">Document links pending verification.</div>
-
-:::
-
-::: {.entry}
-### Wage Growth in Lithuania between 2008 and 2020: Observed Drivers and Underlying Shocks
-
-<div class="meta">With Valentin Jouvanceau<br>Baltic Journal of Economics; Lietuvos Bankas Occasional Paper No. 44/2023</div>
-
-<div class="note">Document links pending verification.</div>
+<div class="meta">
+<a href="https://www.lb.lt/uploads/publications/docs/57130_9097deef8cdb788466f75afda6ecc775.pdf">Lithuanian Economic Review, Box 4</a></div>
 
 :::
 
 ::: {.entry}
-### Beyond the Traditional Unemployment Rate during Covid-19 in Lithuania
 
-<div class="meta">With Kristijonas Vėlyvis<br>Lietuvos Bankas Occasional Paper No. 40/2021</div>
+An Ex-Ante Assessment of the Proposal to Reform the Second Pillar of the Lithuanian Pension System
 
-<div class="note">Document links pending verification.</div>
+<div class="meta">With Karolis Bielskis, Federica Brenna, Stefan Girstmair, and Anup Mulay<br>
+<a href="https://www.lb.lt/en/publications/an-ex-ante-assessment-of-the-proposal-to-reform-the-second-pillar-of-the-lithuanian-pension-system">Lietuvos Bankas Occasional Paper No. 57/2025</a></div>
 
 :::
 
 ::: {.entry}
-### A First Glance at the Minimum Wage Incidence in Lithuania Using Social Security Data
 
-<div class="meta">With Linas Tarasonis<br>Ekonomika: The Journal of Vilnius University; Lietuvos Bankas Discussion Paper No. 23/2020</div>
+The Public-Private Sector Wage Gap in Lithuania: Evidence from Social Security Data
 
-<div class="note">Document links pending verification.</div>
+<div class="meta">With Karolina Jonuškaitė<br>
+<a href="https://doi.org/10.1080/1406099X.2025.2475593">Baltic Journal of Economics</a> ·
+<a href="https://www.lb.lt/en/publications/the-public-private-sector-wage-gap-in-lithuania-evidence-from-social-security-data">Lietuvos Bankas Discussion Paper No. 40/2025</a></div>
 
 :::
 
+::: {.entry}
+
+Wage Growth in Lithuania from 2008 to 2020: Observed Drivers and Underlying Shocks
+
+<div class="meta">With Valentin Jouvanceau<br>
+<a href="https://doi.org/10.1080/1406099X.2023.2254488">Baltic Journal of Economics</a> ·
+<a href="https://www.lb.lt/en/publications/wage-growth-in-lithuania-from-2008-to-2020-observed-drivers">Lietuvos Bankas Occasional Paper No. 44/2023</a></div>
+
+:::
+
+::: {.entry}
+
+Beyond the Traditional Unemployment Rate during Covid-19 in Lithuania
+
+<div class="meta">With Kristijonas Vėlyvis<br>
+<a href="https://www.lb.lt/uploads/publications/docs/33298_c9f4c21cf2731f213be75c49b1cd574a.pdf">Lietuvos Bankas Occasional Paper No. 40/2021</a></div>
+
+:::
+
+::: {.entry}
+
+A First Glance at the Minimum Wage Incidence in Lithuania Using Social Security Data
+
+<div class="meta">With Linas Tarasonis<br>
+<a href="https://doi.org/10.15388/Ekon.2021.1.2">Ekonomika: The Journal of Vilnius University</a> ·
+<a href="https://www.lb.lt/en/publications/a-first-glance-at-the-minimum-wage-incidence-in-lithuania-using-social-security-data">Lietuvos Bankas Discussion Paper No. 23/2020</a></div>
+
+:::
