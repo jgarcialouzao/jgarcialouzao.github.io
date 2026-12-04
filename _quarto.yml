@@ -1,41 +1,30 @@
 project:
   type: website
-  output-dir: docs
-
+  output-dir: _site
 website:
   title: "Jose Garcia-Louzao"
-  site-url: "https://YOUR-USERNAME.github.io"
+  site-url: https://jgarcialouzao.github.io
   navbar:
+    title: "Jose Garcia-Louzao"
     left:
-      - href: index.qmd
-        text: About
-      - href: publications.qmd
-        text: Publications
-      - href: projects.qmd
-        text: Research
-      - href: policy.qmd
-        text: Policy Work
-    right:
-      - icon: mortarboard
-        href: https://scholar.google.com/citations?user=FEwncBcAAAAJ&hl=en
-        aria-label: Google Scholar
-      - icon: person-badge
-        href: https://orcid.org/0000-0002-2211-1401
-        aria-label: ORCID
-      - icon: linkedin
-        href: https://www.linkedin.com/
-        aria-label: LinkedIn
-      - icon: envelope
-        href: mailto:jose.garcia-louzao@evaf.vu.lt
-        aria-label: Email
+      - text: About
+        href: index.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Research
+        href: projects.qmd
+      - text: Policy
+        href: policy.qmd
+      - text: Media
+        href: media.qmd
   page-footer:
-    left: "© 2026 Jose Garcia-Louzao"
-    right: "Built with Quarto and hosted on GitHub Pages"
-  search: false
-
+    left: "Jose Garcia-Louzao · Vilnius, Lithuania"
+    right: "[Google Scholar](https://scholar.google.com/citations?user=FEwncBcAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-2211-1401) · [LinkedIn](https://www.linkedin.com/in/garcialouzao/) · [Email](mailto:jgarcialouzao@lb.lt)"
 format:
   html:
     theme: cosmo
-    css: styles/site.css
+    css: styles.css
     toc: false
-    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">'
