@@ -6,12 +6,15 @@ title: "Current research projects"
 
 ### The Graying Job Ladder: The Role of Ageing for Reallocation and Growth
 
-<div class="meta">
-with <details class="coauthors">
-<summary>OECD LinkEED 2.0 research team</summary>
-<div class="coauthor-list">Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barreto, Felipe Bento Caires, Lucas Chen, Dogan Gülümser, Salvatore Lattanzio, Benjamin Lochner, Stefano Lombardi, Tahsin Mehdi, Jordy Meekes, Balázs Muraközy, Marco G. Palladino, Kjell Salvanes, Oskar Nordström Skans, Rune Vejlin, and Wouter Zwysen</div>
-</details><span class="status"> · In progress</span>
-</div>
+<div class="meta">with OECD LinkEED 2.0 research team · In progress</div>
+
+<details class="team-details">
+<summary>Research team</summary>
+Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barreto, Felipe Bento Caires, Lucas Chen, Dogan Gülümser, Salvatore Lattanzio, Benjamin Lochner, Stefano Lombardi, Tahsin Mehdi, Jordy Meekes, Balázs Muraközy, Marco G. Palladino, Kjell Salvanes, Oskar Nordström Skans, Rune Vejlin, and Wouter Zwysen
+
+</details>
+
+:::
 
 :::
 
