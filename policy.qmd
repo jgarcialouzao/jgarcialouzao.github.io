@@ -7,8 +7,8 @@ title: "Policy"
 ### Lithuania's Fertility Challenge: Trends and Policy Options
 
 <div class="meta">with Federica Brenna and Stefan Girstmair<br>
-<a href="https://www.lb.lt/en/publications/lithuanias-fertility-challenge-trends-and-policy-options">Lietuvos Bankas Occasional Paper No. 63/2026</a></div>
-<div class="note"> <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt</a> · <a href="https://www.bernardinai.lt/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas/">Bernardinai.lt</a> · <a href="https://www.lb.lt/lt/naujienos/gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe">Bank of Lithuania</a>
+<a href="https://www.lb.lt/en/publications/lithuanias-fertility-challenge-trends-and-policy-options">Lietuvos Bankas Occasional Paper No. 63/2026</a>
+class="note"> <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt</a> · <a href="https://www.bernardinai.lt/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas/">Bernardinai.lt</a> · <a href="https://www.lb.lt/lt/naujienos/gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe">Bank of Lithuania</a>
 </div>
 
 :::
