@@ -12,7 +12,7 @@ title: "Current research projects"
 <summary>Research team</summary>
 Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barreto, Felipe Bento Caires, Lucas Chen, Dogan Gülümser, Salvatore Lattanzio, Benjamin Lochner, Stefano Lombardi, Tahsin Mehdi, Jordy Meekes, Balázs Muraközy, Marco G. Palladino, Kjell Salvanes, Oskar Nordström Skans, Rune Vejlin, and Wouter Zwysen </details>
 
-<!--
+
 ::: {.entry}
 ### Firms and Assortative Mating: Where You Work and Who You Marry
 
@@ -20,6 +20,11 @@ Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barre
 
 :::
 
+### The Labor Market Consequences of Fatal Shocks in Households
+
+<div class="meta">with Pia Heckl · In progress</div>
+
+<!--
 ::: {.entry}
 ### Where Careers Begin: Firm Types and the Gender Wage Gap
 
