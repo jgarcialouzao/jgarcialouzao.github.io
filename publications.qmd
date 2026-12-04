@@ -9,7 +9,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jdeveco.2026.103821">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong><a href="https://www.sciencedirect.com/science/article/abs/pii/S0304387826001045?via%3Dihub">Online Appendix</a> · <a href="https://bse.eu/research/labor-market-competition-and-inequality">BSE Working Paper No. 1570</a><br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a> · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
+<div class="note"><strong>Research materials: </strong><a href="https://www.sciencedirect.com/science/article/abs/pii/S0304387826001045?via%3Dihub">Online Appendix</a> · <a href="https://bse.eu/research/labor-market-competition-and-inequality">BSE Working Paper No. 1570</a><br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a> · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
 
 :::
 
@@ -20,7 +20,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jmacro.2026.103775">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://www.grid-database.org/research-paper/lithuania-2026">GRID Working Paper</a>; <a href="https://www.grid-database.org/data">GRID Database</a> <br><strong>Media and summaries:</strong><a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://www.grid-database.org/research-paper/lithuania-2026">GRID Working Paper</a> ·  <a href="https://www.grid-database.org/data">GRID Database</a> <br><strong>Media and summaries: </strong><a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
 
 :::
 
@@ -31,7 +31,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s10888-025-09692-7">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mw_distribution_jei2025">Replication<a/>, </a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs10888-025-09692-7/MediaObjects/10888_2025_9692_MOESM1_ESM.pdf">Online Appendix</a>, <a href="https://www.lb.lt/uploads/publications/docs/46084_683baf43be5a610e75f71243a4b10395.pdf">LB Discussion Paper no. 37</a> <br><strong>Media and summaries:<a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mw_distribution_jei2025">Replication Files<a/> ·  </a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs10888-025-09692-7/MediaObjects/10888_2025_9692_MOESM1_ESM.pdf">Online Appendix</a> ·  <a href="https://www.lb.lt/uploads/publications/docs/46084_683baf43be5a610e75f71243a4b10395.pdf">LB Discussion Paper no. 37</a> <br><strong>Media and summaries: <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
 
 :::
 
@@ -42,7 +42,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s13209-025-00323-y">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/womenFFF_series2025">Replication Files</a> ·  <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs13209-025-00323-y/MediaObjects/13209_2025_323_MOESM1_ESM.pdf">Online Appendix</a> · <a href="https://www.ifo.de/en/cesifo/publications/2024/working-paper/womens-voice-work-and-family-friendly-firms">CESifo Working Paper no. 10982</a></div>
 
 :::
 
