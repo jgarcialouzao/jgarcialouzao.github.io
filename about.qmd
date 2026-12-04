@@ -12,11 +12,10 @@ I am also a Research Affiliate of the [CESifo Research Network](https://www.cesi
 [Lietuvos bankas↗](https://www.lb.lt/en/jose-garcia-louzao-perez-phd) · [Vilnius University↗](https://mokslininkai.vu.lt/en/researchers/jose-garcia-louzao) · [CESifo↗](https://www.ifo.de/en/cesifo/network-member/garcia-louzao-jose)
 
 **Contact**
+
 [jgarcialouzao@lb.lt](mailto:jgarcialouzao@lb.lt) · [jose.garcia-louzao@evaf.vu.lt](mailto:jose.garcia-louzao@evaf.vu.lt)
 
 ## Grants & Fellowships
-<details>
-<summary>View grants and fellowships (6)</summary>
 <ul class="grants-list">
 <li><strong>Spanish Ministry of Science and Innovation</strong> · 2025–2029<br><span class="meta">PID2024-162349NB-I00 · PIs: Ana Rute Cardoso and Cristina Belles Obrero</span></li>
 <li><strong>OPUS 22, Polish National Science Center</strong> · 2023–2025<br><span class="meta">2021/43/B/HS4/03241 · PI: Lucas van der Velde</span></li>
@@ -25,7 +24,7 @@ I am also a Research Affiliate of the [CESifo Research Network](https://www.cesi
 <li><strong>DAINA Polish–Lithuanian Funding Initiative</strong> · 2021<br><span class="meta">S-LL-19-3 · PI: Linas Tarasonis</span></li>
 <li><strong>Fundació Bancària La Caixa PhD Fellowship</strong> · 2015–2019<br><span class="meta">LCF/BQ/DE15/1036001</span></li>
 </ul>
-</details>
+
 
 ## Academic & Professional Service
 
