@@ -31,7 +31,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s10888-025-09692-7">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mw_distribution_jei2025">Replication Files<a/> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs10888-025-09692-7/MediaObjects/10888_2025_9692_MOESM1_ESM.pdf">Online Appendix</a> ·  <a href="https://www.lb.lt/uploads/publications/docs/46084_683baf43be5a610e75f71243a4b10395.pdf">LB Discussion Paper no. 37</a> <br><strong>Media and summaries: <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mw_distribution_jei2025">Replication Files<a/> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs10888-025-09692-7/MediaObjects/10888_2025_9692_MOESM1_ESM.pdf">Online Appendix</a> ·  <a href="https://www.lb.lt/uploads/publications/docs/46084_683baf43be5a610e75f71243a4b10395.pdf">LB Discussion Paper no. 37</a> <br><strong>Media and summaries</strong>: <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
 
 :::
 
@@ -42,7 +42,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s13209-025-00323-y">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/womenFFF_series2025">Replication Files</a> ·  <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs13209-025-00323-y/MediaObjects/13209_2025_323_MOESM1_ESM.pdf">Online Appendix</a> · <a href="https://www.ifo.de/en/cesifo/publications/2024/working-paper/womens-voice-work-and-family-friendly-firms">CESifo Working Paper no. 10982</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/womenFFF_series2025">Replication Files</a> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs13209-025-00323-y/MediaObjects/13209_2025_323_MOESM1_ESM.pdf">Online Appendix</a> · <a href="https://www.ifo.de/en/cesifo/publications/2024/working-paper/womens-voice-work-and-family-friendly-firms">CESifo Working Paper no. 10982</a></div>
 
 :::
 
@@ -53,7 +53,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2025.102686">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/coopscareers_le2025">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537125000132-mmc1.pdf">Online Appendix</a> · CESifo Working Paper No. 11632</a> <br><strong>Media and summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong>  <a href="https://smlr.rutgers.edu/faculty-research-engagement/institute-study-employee-ownership-and-profit-sharing/rutgers-smlr-2021-2022-fellows">Funded by The Rutgers Institute for the Study of Employee Ownership and Profit Sharing</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/coopscareers_le2025">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537125000132-mmc1.pdf">Online Appendix</a> · CESifo Working Paper no. 11632</a> <br><strong>Media and summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong>  <a href="https://smlr.rutgers.edu/faculty-research-engagement/institute-study-employee-ownership-and-profit-sharing/rutgers-smlr-2021-2022-fellows">Funded by The Rutgers Institute for the Study of Employee Ownership and Profit Sharing</a></div>
 
 :::
 
@@ -64,7 +64,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/ecot.12427">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication · CESifo Working Paper no. 10883</a> <br><strong>Media and summaries:</strong> <a href="https://cepr.org/voxeu/columns/dissecting-firms-market-power-eu-accession-evidence-lithuania">VoxEU</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/markups_markdownsLT_etic2024">Replication Files</a> · <a href="https://www.ifo.de/en/cesifo/publications/2024/working-paper/dynamics-product-and-labor-market-power-evidence-lithuania">CESifo Working Paper no. 10883</a> <br><strong>Media and summaries:</strong> <a href="https://cepr.org/voxeu/columns/dissecting-firms-market-power-eu-accession-evidence-lithuania">VoxEU</a></div>
 
 :::
 
@@ -75,7 +75,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/irel.12348">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication · working paper <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt</a> · <a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt</a> · VU Science · BdP Economics in a Picture · Portuguese Economy Research Report</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://www.ifo.de/en/cesifo/publications/2023/working-paper/coworker-networks-and-labor-market-outcomes-displaced-workers">CESifo Working Paper no. 10442</a> <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt</a> · <a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt</a> · <a href="https://research.pej.pt/2022/03/coworker-network-effects-on-displaced-workers/">Portuguese Economy Research Report</a></div>
 
 :::
 
@@ -86,7 +86,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jce.2022.12.002">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication · appendix · working paper <br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a> · LB Newsletter · Lithuanian Economic Review</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/minwage-lt_jce2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0147596722000889-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4273438#">CESifo Working Paper no. 10064</a> <br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a>
 
 :::
 
@@ -97,7 +97,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102290">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication · appendix · working paper<br><strong>Media and summaries:</strong> BdE Research Feature · El Confidencial<br><strong>Recognition:</strong> Award: Lluis Fina Prize runner-up, Spanish Association of Labor Economics.</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/dual-returns_le2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122001804-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4259629#">CESifo Working Paper no. 10032</a> <br><strong>Media and summaries:</strong> <a href="https://www.bde.es/f/webbde/SES/AnalisisEconomico/Investigacion/Investigacion_destacada/RU_Fall2022_Features_DT2211.pdf">BdE Research Feature</a> · El Confidencial<br><strong>Recognition:</strong> <a href="https://aeet.eu/premio-lluis-fina/">Awarded the Lluis Fina Prize runner-up by Spanish Association of Labor Economics</a></div>
 
 :::
 
@@ -108,7 +108,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1093/oep/gpac032">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication · appendix · working paper<br><strong>Media and summaries:</strong> LB Newsletter</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/productivity-lt_oep2022">Replication Files</a> · <a href="https://www.lb.lt/uploads/publications/docs/28762_625fe7987f358a7a9c904db365fa14de.pdf">LB Working Paper no. 86</a> 
 
 :::
 
@@ -119,7 +119,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102143">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> Replication · appendix · working paper <strong>Recognition:</strong> Award: Luis Toharia Grant, Spanish Association of Labor Economics.</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mobility-epl_le2022">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122000367-mmc1.pdf">Online Appendix</a>· <a href="">LB Working Paper no. 76</a> <strong>Recognition:</strong> <a href="http://www.aeet.eu/index.php/en/the-luis-toharia-grant">Awarded the Luis Toharia Grant by Spanish Association of Labor Economics.</a></div>
 
 :::
 
@@ -130,6 +130,6 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/bjir.12559">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> RReplication · appendix · working paper</div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/cycle-workerowned_bjir2021">Replication Files</a> · <a href="https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fbjir.12559&file=bjir12559-sup-0001-Appendix.pdf">Online Appendix</a>· <a href="https://www.lb.lt/uploads/publications/docs/23781_984a26c729794f8316d9822931d959b5.pdf">LB Working Paper no. 68</a></div>
 
 :::
