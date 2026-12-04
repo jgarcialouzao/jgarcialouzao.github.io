@@ -1,13 +1,11 @@
 ---
-title: "Research"
+title: "Research in progress"
 ---
-
-## Research in progress
 
 ::: {.entry}
 ### The Graying Job Ladder: The Role of Ageing for Reallocation and Growth
 
-<div class="meta">With OECD LinkEED 2.0 Team · In progress</div>
+<div class="meta">with OECD LinkEED 2.0 Team · In progress</div>
 
 :::
 
@@ -16,27 +14,27 @@ title: "Research"
 ::: {.entry}
 ### Firms and Assortative Mating: Where You Work and Who You Marry
 
-<div class="meta">With Nezih Guner and Alessandro Ruggieri · In progress</div>
+<div class="meta">with Nezih Guner and Alessandro Ruggieri · In progress</div>
 
 :::
 
 ::: {.entry}
 ### Where Careers Begin: Firm Types and the Gender Wage Gap
 
-<div class="meta">With Pia Heckl and Sofija Volungevičiūtė · In progress</div>
+<div class="meta">with Pia Heckl and Sofija Volungevičiūtė · In progress</div>
 
 :::
 
 ::: {.entry}
 ### Parental Leave Design and Mothers' Leave Responses
 
-<div class="meta">With Julius Ilciukas and Linas Tarasonis · In progress</div>
+<div class="meta">with Julius Ilciukas and Linas Tarasonis · In progress</div>
 
 :::
 
 ::: {.entry}
 ### Introducing Flexicurity: Labor Market Effects of an Unemployment Insurance Reform and Severance Pay
 
-<div class="meta">With Eliana Coschignano, Jonas Jessen, Robin Jessen, and Linas Tarasonis · In progress</div>
+<div class="meta">with Eliana Coschignano, Jonas Jessen, Robin Jessen, and Linas Tarasonis · In progress</div>
 
 :::
