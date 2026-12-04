@@ -40,7 +40,3 @@ title: "Research"
 <div class="meta">With Eliana Coschignano, Jonas Jessen, Robin Jessen, and Linas Tarasonis · In progress</div>
 
 :::
-
-## Working papers
-
-Working-paper versions associated with published research are noted on the [Publications](publications.qmd) page. Links will be added when their exact URLs are verified.

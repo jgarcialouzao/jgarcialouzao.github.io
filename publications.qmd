@@ -9,7 +9,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jdeveco.2026.103821">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt; VoxEU</div>
+<div class="note"><strong>Research materials:</strong> Appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
 
 :::
 
@@ -20,7 +20,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jmacro.2026.103775">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Working paper; GRID Database. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt</div>
+<div class="note"><strong>Research materials:</strong> Working paper; GRID Database. Links pending verification.<br><strong>Media and summaries:</strong> Delfi.lt</div>
 
 :::
 
@@ -31,7 +31,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s10888-025-09692-7">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> Delfi.lt</div>
 
 :::
 
@@ -42,7 +42,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s13209-025-00323-y">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
 
 :::
 
@@ -53,7 +53,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2025.102686">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Funded by Rutgers Institute for the Study of Employee Ownership and Profit Sharing; IZA World of Labor; Nada es Gratis</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong> Research funding: The Rutgers Institute for the Study of Employee Ownership and Profit Sharing.</div>
 
 :::
 
@@ -64,7 +64,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/ecot.12427">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> VoxEU</div>
+<div class="note"><strong>Research materials:</strong> Replication, working paper. Links pending verification.<br><strong>Media and summaries:</strong> <a href="https://cepr.org/voxeu/columns/dissecting-firms-market-power-eu-accession-evidence-lithuania">VoxEU</a></div>
 
 :::
 
@@ -75,7 +75,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/irel.12348">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt; LRT.lt; VU Science; BdP Economics in a Picture; Portuguese Economy Research Report</div>
+<div class="note"><strong>Research materials:</strong> Replication, working paper. Links pending verification.<br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt</a> · <a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt</a> · VU Science · BdP Economics in a Picture · Portuguese Economy Research Report</div>
 
 :::
 
@@ -86,7 +86,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jce.2022.12.002">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Delfi.lt; Nada es Gratis; LB Newsletter; Lithuanian Economic Review</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a> · LB Newsletter · Lithuanian Economic Review</div>
 
 :::
 
@@ -97,7 +97,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102290">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Lluis Fina Prize runner-up; BdE Research Feature; El Confidencial</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> BdE Research Feature · El Confidencial<br><strong>Recognition:</strong> Award: Lluis Fina Prize runner-up, Spanish Association of Labor Economics.</div>
 
 :::
 
@@ -108,7 +108,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1093/oep/gpac032">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> LB Newsletter</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> LB Newsletter</div>
 
 :::
 
@@ -119,7 +119,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102143">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Coverage / recognition:</strong> Luis Toharia Grant; Galileo Magazine</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.<br><strong>Media and summaries:</strong> Galileo Magazine<br><strong>Recognition:</strong> Award: Luis Toharia Grant, Spanish Association of Labor Economics.</div>
 
 :::
 
@@ -130,7 +130,6 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/bjir.12559">Published paper ↗</a></div>
 
-<div class="note"><strong>Additional materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
+<div class="note"><strong>Research materials:</strong> Replication, appendix, working paper. Links pending verification.</div>
 
 :::
-
