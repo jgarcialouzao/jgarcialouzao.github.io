@@ -119,7 +119,7 @@ title: "Publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102143">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mobility-epl_le2022">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122000367-mmc1.pdf">Online Appendix</a>· <a href="">LB Working Paper no. 76</a> <strong>Recognition:</strong> <a href="http://www.aeet.eu/index.php/en/the-luis-toharia-grant">Awarded the Luis Toharia Grant by Spanish Association of Labor Economics.</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mobility-epl_le2022">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122000367-mmc1.pdf">Online Appendix</a>· <a href="">LB Working Paper no. 76</a> <br><strong>Recognition:</strong> <a href="http://www.aeet.eu/index.php/en/the-luis-toharia-grant">Awarded the Luis Toharia Grant by Spanish Association of Labor Economics.</a></div>
 
 :::
 
