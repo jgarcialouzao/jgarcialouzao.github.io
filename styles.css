@@ -40,27 +40,17 @@ details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;c
 .page-footer{border-top:1px solid var(--line);font-size:.82rem}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;white-space:normal;gap:.6rem}
 
 /* Homepage name uses a dedicated class, not h1: no Quarto heading transforms. */
-.hero .name-heading {
-  font-family:Manrope,Inter,Arial,sans-serif !important;
-  font-size:clamp(1.55rem,3vw,2.8rem) !important;
-  font-weight:500 !important;
-  text-transform:none !important;
-  letter-spacing:-.045em !important;
-  line-height:1.18;
-  color:#213B59 !important;
-  margin:0 0 2rem;
-}
-.hero .name-text {text-transform:none !important;}
 .hero .name-dot {
-  display:inline-block !important;
-  width:7px !important;
-  height:7px !important;
-  border-radius:50% !important;
-  background-color:#8DAFC4 !important;
-  margin-left:5px !important;
-  vertical-align:middle !important;
+  display: inline-block !important;
+  width: 7px !important;
+  height: 7px !important;
+  border-radius: 50% !important;
+  background-color: #8DAFC4 !important;
+  margin-left: 5px !important;
+
+  position: relative !important;
+  top: 3px !important;
 }
-.hero .name-heading::before,.hero .name-heading::after {content:none !important;display:none !important;}
 @media(max-width:700px){
   .hero {grid-template-columns:1fr !important;padding-top:1.5rem;}
   .hero .name-heading {font-size:clamp(1.45rem,5.4vw,2.15rem) !important;}
