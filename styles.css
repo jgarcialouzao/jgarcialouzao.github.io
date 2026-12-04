@@ -66,3 +66,12 @@ details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;c
   .hero .name-heading {font-size:clamp(1.45rem,5.4vw,2.15rem) !important;}
   .portrait {max-width:350px;}
 }
+
+/* Research page: remove divider above OECD team */
+
+#quarto-content details.team {
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
