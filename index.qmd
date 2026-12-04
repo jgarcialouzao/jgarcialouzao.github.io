@@ -12,7 +12,7 @@ page-layout: full
 
 ::: {.affiliation}
 <div class="role">Associate Professor</div> <a href="https://www.vu.lt/en/">Vilnius University ↗</a>
-:
+
 ::: {.affiliation}
 <div class="role">Research Affiliate</div> <a href="https://www.cesifo.org/">CESifo Research Network ↗</a>
 
