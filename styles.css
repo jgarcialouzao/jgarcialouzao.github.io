@@ -46,3 +46,19 @@ a,a:visited {color:var(--link)!important;text-underline-offset:4px} a:hover{colo
 details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--link)}.grants-list li{margin-bottom:1rem}
 .page-footer{border-top:1px solid var(--line);font-size:.82rem}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;white-space:normal;gap:.6rem}
 @media(max-width:700px){#quarto-content .hero{grid-template-columns:1fr;padding-top:1.5rem}#quarto-content .hero h1{font-size:clamp(2.1rem,9vw,3rem)!important}.portrait{max-width:350px}#quarto-content .quarto-title h1,#quarto-content h1.title{letter-spacing:.045em!important}}
+
+/* Final homepage refinement: single-line mixed-case name, no forced break. */
+#quarto-content .hero h1 {
+  text-transform: none !important;
+  white-space: nowrap;
+  font-size: clamp(1.55rem, 3.5vw, 3.15rem) !important;
+  letter-spacing: -.055em !important;
+  font-weight: 500 !important;
+}
+@media (max-width: 650px) {
+  #quarto-content .hero h1 {
+    white-space: normal;
+    font-size: clamp(1.65rem, 6.5vw, 2.5rem) !important;
+    overflow-wrap: normal;
+  }
+}
