@@ -5,7 +5,7 @@ title: "Media"
 ::: {.entry}
 ### The fall in fertility in Lithuania
 
-<div class="meta">In Lithuanian</div>
+<div class="meta">in Lithuanian</div>
 
 <div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/3095292/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas">LRT.lt ↗</a><a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt ↗</a></div>
 
@@ -14,7 +14,7 @@ title: "Media"
 ::: {.entry}
 ### Wage inequality in Lithuania
 
-<div class="meta">In Lithuanian</div>
+<div class="meta">in Lithuanian</div>
 
 <div class="resource-links"><a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt ↗</a></div>
 
@@ -37,7 +37,7 @@ title: "Media"
 ::: {.entry}
 ### First job in an employee-owned firm
 
-<div class="meta">In Spanish</div>
+<div class="meta">in Spanish</div>
 
 <div class="resource-links"><a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis ↗</a></div>
 
@@ -53,7 +53,7 @@ title: "Media"
 ::: {.entry}
 ### Personal connections in the labor market
 
-<div class="meta">In Lithuanian</div>
+<div class="meta">in Lithuanian</div>
 
 <div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt ↗</a><a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt ↗</a></div>
 
@@ -62,7 +62,7 @@ title: "Media"
 ::: {.entry}
 ### Minimum wage in Lithuania
 
-<div class="meta">In Spanish</div>
+<div class="meta">in Spanish</div>
 
 <div class="resource-links"><a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis ↗</a></div>
 
@@ -71,7 +71,7 @@ title: "Media"
 ::: {.entry}
 ### Temporary contracts and workers' careers
 
-<div class="meta">In Spanish</div>
+<div class="meta">in Spanish</div>
 
 <div class="resource-links"><a href="https://www.elconfidencial.com/economia/2022-03-06/coste-temporalidad-espana-salario-15-inferior-indefinidos_3386684/">El Confidencial ↗</a></div>
 
