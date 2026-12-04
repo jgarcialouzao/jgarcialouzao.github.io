@@ -36,24 +36,42 @@ body .navbar,body .entry,body .affiliation,body .page-footer,body details{border
 .team p{max-width:760px;color:#64788C!important;font-size:.88rem}
 .page-columns .content{max-width:960px}
 
-/* Rounded Nordic accent */
 
-
-
-/* Single circular Nordic accent: applies to page and section headings. */
-:root { --nordic-dot: #8DAFC4; }
+/* Clean editorial headings: no decorative dots, no mobile alignment artifacts. */
 #quarto-content h1::after,
-#quarto-content h2::after { content: none !important; }
-#quarto-content .hero h1::after,
+#quarto-content h2::after,
+#quarto-content h3::after,
 #quarto-content .quarto-title h1::after,
-#quarto-content h1.title::after,
-#quarto-content main h2::after {
-  content: "" !important;
-  display: inline-block !important;
-  width: .14em;
-  height: .14em;
-  border-radius: 50% !important;
-  background-color: var(--nordic-dot) !important;
-  margin-left: .12em;
-  vertical-align: .08em;
+#quarto-content .hero h1::after { content:none !important; display:none !important; }
+#quarto-content .quarto-title h1,
+#quarto-content h1.title {
+  font-family:Manrope,Inter,system-ui,sans-serif !important;
+  font-size:clamp(1.65rem,3.4vw,2.5rem) !important;
+  font-weight:600 !important;
+  text-transform:uppercase;
+  letter-spacing:.075em !important;
+  line-height:1.25;
+  color:#213B59 !important;
+}
+#quarto-content main h2,
+#quarto-content .content h2 {
+  font-family:Manrope,Inter,system-ui,sans-serif !important;
+  font-size:clamp(.95rem,1.8vw,1.15rem) !important;
+  font-weight:650 !important;
+  text-transform:uppercase;
+  letter-spacing:.095em !important;
+  line-height:1.5;
+  color:#355F82 !important;
+}
+#quarto-content .entry h3 {text-transform:none;letter-spacing:-.025em !important;}
+#quarto-content .hero h1 {
+  font-size:clamp(2.5rem,5.4vw,4.6rem) !important;
+  font-weight:500 !important;
+  text-transform:none !important;
+  letter-spacing:-.075em !important;
+  line-height:1.08;
+}
+@media(max-width:600px){
+  #quarto-content .quarto-title h1,#quarto-content h1.title{letter-spacing:.045em !important;}
+  #quarto-content .hero h1{font-size:clamp(2.1rem,9vw,3rem) !important;}
 }
