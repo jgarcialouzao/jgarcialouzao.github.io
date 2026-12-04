@@ -36,3 +36,10 @@ title: "Current research projects"
 <div class="meta">with Eliana Coschignano, Jonas Jessen, Robin Jessen, and Linas Tarasonis · In progress</div>
 
 :::
+
+
+details.team {
+  border-top: none !important;
+  padding-top: 0;
+  margin-top: 0;
+}
