@@ -5,7 +5,9 @@ page-layout: full
 
 ::: {.hero}
 ::: {.hero-text}
-<div class="name-heading"><span class="accent-letter">J</span>ose Garcia-Louzao</div>
+<div class="name-heading">
+  <span class="initial">J</span><span class="name-light">ose </span><span class="initial">G</span><span class="name-light">arcia-</span><span class="initial">L</span><span class="name-light">ouzao</span>
+</div>
 
 ::: {.affiliation}
 <div class="role">Head of the Applied Macroeconomics Research Division</div>
