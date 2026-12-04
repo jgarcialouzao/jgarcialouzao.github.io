@@ -8,6 +8,7 @@ title: "Current research projects"
 <div class="meta">with OECD LinkEED 2.0 Team · In progress </div>
 <details class="team"><summary>View OECD LinkEED 2.0 research team</summary><p>Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barreto, Felipe Bento Caires, Lucas Chen, Dogan Gülümser, Salvatore Lattanzio, Benjamin Lochner, Stefano Lombardi, Tahsin Mehdi, Jordy Meekes, Balázs Muraközy, Marco G. Palladino, Kjell Salvanes, Oskar Nordström Skans, Rune Vejlin, and Wouter Zwysen</p></details>
 
+:::
 
 ::: {.entry}
 ### Firms and Assortative Mating: Where You Work and Who You Marry
