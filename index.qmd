@@ -4,8 +4,8 @@ page-layout: full
 ---
 
 ::: {.hero}
-::: {}
-<div class="name-heading" role="heading" aria-level="1" style="font-family:Manrope,Inter,Arial,sans-serif;font-weight:500;text-transform:none;letter-spacing:-0.045em;line-height:1.15;color:#213B59"><span class="name-text">Jose Garcia-Louzao</span><span class="name-dot" aria-hidden="true"></span></div>
+::: {.hero-text}
+<div class="name-heading"><span class="accent-letter">J</span>ose Garcia-Louzao</div>
 
 ::: {.affiliation}
 <div class="role">Head of the Applied Macroeconomics Research Division</div>
@@ -25,7 +25,6 @@ page-layout: full
 :::
 
 <a class="cv-link" href="https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9">Curriculum vitae ↗</a>
-
 <div class="profile-links"><a href="https://scholar.google.com/citations?user=FEwncBcAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-2211-1401">ORCID ↗</a><a href="https://www.linkedin.com/in/garcialouzao/">LinkedIn ↗</a><a href="mailto:jgarcialouzao@lb.lt">Email ↗</a></div>
 :::
 ::: {.portrait}
