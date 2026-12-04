@@ -27,14 +27,7 @@ a,a:visited {color:var(--link)!important;text-underline-offset:4px} a:hover{colo
 }
 #quarto-content main h2::after,#quarto-content .content h2::after {content:none!important;display:none!important}
 #quarto-content .hero {max-width:1100px;margin:auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(220px,.75fr);gap:clamp(2rem,5vw,5rem);align-items:center;padding:3.2rem 1rem 2rem}
-#quarto-content .hero h1 {
- font-family:Manrope,Inter,sans-serif!important;font-size:clamp(1.6rem,3.1vw,3rem)!important;
- font-weight:500!important;text-transform:none!important;letter-spacing:-.05em!important;
- line-height:1.15;margin:0 0 2rem;white-space:nowrap;
-}
-/* Homepage accent is a real element inside the heading, not a pseudo-element. */
-#quarto-content .hero h1::after {content:none!important;display:none!important}
-#quarto-content .hero h1 .name-dot {display:inline-block;width:.13em;height:.13em;border-radius:50%;background:#8DAFC4;margin-left:.055em;vertical-align:.1em}
+
 .affiliation{border-top:1px solid var(--line);padding:12px 0}.affiliation .role{font-size:.9rem}.affiliation a{font-size:.86rem}
 .portrait{background:#D9DFDF;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
 .portrait img{display:block;width:100%;max-height:520px;object-fit:cover}
@@ -45,4 +38,31 @@ a,a:visited {color:var(--link)!important;text-underline-offset:4px} a:hover{colo
 .resource-links{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;font-size:.88rem;margin-top:.7rem}
 details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--link)}.grants-list li{margin-bottom:1rem}
 .page-footer{border-top:1px solid var(--line);font-size:.82rem}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;white-space:normal;gap:.6rem}
-@media(max-width:700px){#quarto-content .hero{grid-template-columns:1fr;padding-top:1.5rem}#quarto-content .hero h1{font-size:clamp(1.55rem,5.8vw,2.3rem)!important;white-space:normal}.portrait{max-width:350px}}
+
+/* Homepage name uses a dedicated class, not h1: no Quarto heading transforms. */
+.hero .name-heading {
+  font-family:Manrope,Inter,Arial,sans-serif !important;
+  font-size:clamp(1.55rem,3vw,2.8rem) !important;
+  font-weight:500 !important;
+  text-transform:none !important;
+  letter-spacing:-.045em !important;
+  line-height:1.18;
+  color:#213B59 !important;
+  margin:0 0 2rem;
+}
+.hero .name-text {text-transform:none !important;}
+.hero .name-dot {
+  display:inline-block !important;
+  width:7px !important;
+  height:7px !important;
+  border-radius:50% !important;
+  background-color:#8DAFC4 !important;
+  margin-left:5px !important;
+  vertical-align:middle !important;
+}
+.hero .name-heading::before,.hero .name-heading::after {content:none !important;display:none !important;}
+@media(max-width:700px){
+  .hero {grid-template-columns:1fr !important;padding-top:1.5rem;}
+  .hero .name-heading {font-size:clamp(1.45rem,5.4vw,2.15rem) !important;}
+  .portrait {max-width:350px;}
+}
