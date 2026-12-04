@@ -11,3 +11,39 @@ body{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.
 details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--blue);font-size:.88rem}details.team{border:0!important;padding-top:0!important;margin-top:.6rem!important}details.team p{max-width:760px;font-size:.85rem;line-height:1.8;color:var(--muted)!important}
 .page-footer{border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)!important}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;gap:.6rem;white-space:normal}
 @media(max-width:700px){.hero{grid-template-columns:1fr;gap:2rem;padding-top:2rem}.name-heading{font-size:clamp(1.8rem,8vw,2.6rem);white-space:normal}.portrait{max-width:330px}.page-heading{font-size:1.65rem;letter-spacing:.055em}}
+
+.coauthors {
+  display: inline;
+}
+
+.coauthors summary {
+  display: inline;
+  cursor: pointer;
+  list-style: none;
+}
+
+.coauthors summary::-webkit-details-marker {
+  display: none;
+}
+
+.coauthors summary::after {
+  content: " ▸";
+  font-size: 0.8em;
+  color: #8aa6b8;
+}
+
+.coauthors[open] summary::after {
+  content: " ▾";
+}
+
+.coauthor-list {
+  display: block;
+  margin-top: 0.35rem;
+  padding-left: 1rem;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
+.status {
+  white-space: nowrap;
+}
