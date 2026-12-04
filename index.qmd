@@ -4,27 +4,44 @@ page-layout: full
 ---
 
 ::: {.hero}
-::: {}
+
+::: {.hero-text}
+
 <h1>Jose Garcia-Louzao</h1>
 
 ::: {.affiliation}
-<div class="role">Head of the Applied Macroeconomics Research Division</div> <a href="https://www.lb.lt/en">Lietuvos bankas ↗</a>
+<div class="role">Head of the Applied Macroeconomics Research Division</div>
+<a href="https://www.lb.lt/en">Lietuvos bankas ↗</a>
+:::
 
 ::: {.affiliation}
-<div class="role">Associate Professor</div> <a href="https://www.vu.lt/en/">Vilnius University ↗</a>
+<div class="role">Associate Professor</div>
+<a href="https://www.vu.lt/en/">Vilnius University ↗</a>
+:::
 
 ::: {.affiliation}
-<div class="role">Research Affiliate</div> <a href="https://www.cesifo.org/">CESifo Research Network ↗</a>
+<div class="role">Research Affiliate</div>
+<a href="https://www.cesifo.org/">CESifo Research Network ↗</a>
+:::
 
 ::: {.affiliation}
-<div class="role">Member</div> <a href="https://www.oecd.org/">OECD LinkEED 2.0 Network ↗</a>
+<div class="role">Member</div>
+<a href="https://www.oecd.org/">OECD LinkEED 2.0 Network ↗</a>
 :::
 
 <a class="cv-link" href="https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9">Curriculum vitae ↗</a>
 
-<div class="profile-links"><a href="https://scholar.google.com/citations?user=FEwncBcAAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://orcid.org/0000-0002-2211-1401">ORCID ↗</a><a href="https://www.linkedin.com/in/garcialouzao/">LinkedIn ↗</a><a href="mailto:jgarcialouzao@lb.lt">Email ↗</a></div>
+<div class="profile-links">
+<a href="https://scholar.google.com/citations?user=FEwncBcAAAAJ&amp;hl=en">Google Scholar ↗</a>
+<a href="https://orcid.org/0000-0002-2211-1401">ORCID ↗</a>
+<a href="https://www.linkedin.com/in/garcialouzao/">LinkedIn ↗</a>
+<a href="mailto:jgarcialouzao@lb.lt">Email ↗</a>
+</div>
+
 :::
+
 ::: {.portrait}
-<img src="portrait.jpg" alt="Professional portrait" loading="eager">
+<img src="portrait.jpg" alt="Professional portrait">
 :::
+
 :::
