@@ -5,7 +5,7 @@ page-layout: full
 
 ::: {.hero}
 ::: {}
-<h1>Jose<br>Garcia-Louzao</h1>
+<h1>Jose Garcia-Louzao</h1>
 
 ::: {.affiliation}
 <div class="role">Head of the Applied Macroeconomics Research Division</div>
