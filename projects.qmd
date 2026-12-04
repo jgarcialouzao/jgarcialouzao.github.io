@@ -12,7 +12,7 @@ title: "Current research projects"
 <summary>Research team</summary>
 Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barreto, Felipe Bento Caires, Lucas Chen, Dogan Gülümser, Salvatore Lattanzio, Benjamin Lochner, Stefano Lombardi, Tahsin Mehdi, Jordy Meekes, Balázs Muraközy, Marco G. Palladino, Kjell Salvanes, Oskar Nordström Skans, Rune Vejlin, and Wouter Zwysen </details>
 
-
+<!--
 ::: {.entry}
 ### Firms and Assortative Mating: Where You Work and Who You Marry
 
@@ -40,3 +40,4 @@ Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barre
 <div class="meta">with Eliana Coschignano, Jonas Jessen, Robin Jessen, and Linas Tarasonis · In progress</div>
 
 :::
+-->
