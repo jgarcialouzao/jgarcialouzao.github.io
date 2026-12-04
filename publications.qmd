@@ -5,7 +5,7 @@ title: "Publications"
 ::: {.entry}
 ### Labor Market Competition and Inequality
 
-<div class="meta">With Alessandro Ruggieri<br><em>Journal of Development Economics, 183, 103821 (2026)</em> · DOI: 10.1016/j.jdeveco.2026.103821</div>
+<div class="meta">with Alessandro Ruggieri<br><em>Journal of Development Economics, 183, 103821 (2026)</em> · DOI: 10.1016/j.jdeveco.2026.103821</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jdeveco.2026.103821">Published paper ↗</a></div>
 
@@ -16,7 +16,7 @@ title: "Publications"
 ::: {.entry}
 ### Earnings Inequality and Risk over Two Decades of Economic Development in Lithuania
 
-<div class="meta">With Linas Tarasonis<br><em>Journal of Macroeconomics, 89, 103375 (2026)</em> · DOI: 10.1016/j.jmacro.2026.103775</div>
+<div class="meta">with Linas Tarasonis<br><em>Journal of Macroeconomics, 89, 103375 (2026)</em> · DOI: 10.1016/j.jmacro.2026.103775</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jmacro.2026.103775">Published paper ↗</a></div>
 
@@ -27,7 +27,7 @@ title: "Publications"
 ::: {.entry}
 ### The Earnings Distribution in Lithuania: The Role of the Minimum Wage
 
-<div class="meta">With Nerijus Černiauskas<br><em>Journal of Economic Inequality, 24, 487–507 (2026)</em> · DOI: 10.1007/s10888-025-09692-7</div>
+<div class="meta">with Nerijus Černiauskas<br><em>Journal of Economic Inequality, 24, 487–507 (2026)</em> · DOI: 10.1007/s10888-025-09692-7</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s10888-025-09692-7">Published paper ↗</a></div>
 
@@ -38,7 +38,7 @@ title: "Publications"
 ::: {.entry}
 ### Women's Voice at Work and Family-Friendly Firms
 
-<div class="meta">With Ruben Perez-Sanz<br><em>SERIEs, 16, 699–717 (2025)</em> · DOI: 10.1007/s13209-025-00323-y</div>
+<div class="meta">with Ruben Perez-Sanz<br><em>SERIEs, 16, 699–717 (2025)</em> · DOI: 10.1007/s13209-025-00323-y</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s13209-025-00323-y">Published paper ↗</a></div>
 
@@ -49,7 +49,7 @@ title: "Publications"
 ::: {.entry}
 ### Employee-Owned Firms and the Careers of Young Workers
 
-<div class="meta">With Gabriel Burdin<br><em>Labour Economics, 95, 102686 (2025)</em> · DOI: 10.1016/j.labeco.2025.102686</div>
+<div class="meta">with Gabriel Burdin<br><em>Labour Economics, 95, 102686 (2025)</em> · DOI: 10.1016/j.labeco.2025.102686</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2025.102686">Published paper ↗</a></div>
 
@@ -60,7 +60,7 @@ title: "Publications"
 ::: {.entry}
 ### The Dynamics of Product and Labor Market Power: Evidence from Lithuania
 
-<div class="meta">With Ziran Ding and Valentin Jouvanceau<br><em>Economics of Transition and Institutional Change, 33(1), 165–194 (2025)</em> · DOI: 10.1111/ecot.12427</div>
+<div class="meta">with Ziran Ding and Valentin Jouvanceau<br><em>Economics of Transition and Institutional Change, 33(1), 165–194 (2025)</em> · DOI: 10.1111/ecot.12427</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1111/ecot.12427">Published paper ↗</a></div>
 
@@ -71,7 +71,7 @@ title: "Publications"
 ::: {.entry}
 ### Coworker Networks and the Labor Market Outcomes of Displaced Workers: Evidence from Portugal
 
-<div class="meta">With Marta Silva<br><em>Industrial Relations: A Journal of Economy and Society, 63(3), 389–413 (2024)</em> · DOI: 10.1111/irel.12348</div>
+<div class="meta">with Marta Silva<br><em>Industrial Relations: A Journal of Economy and Society, 63(3), 389–413 (2024)</em> · DOI: 10.1111/irel.12348</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1111/irel.12348">Published paper ↗</a></div>
 
@@ -82,7 +82,7 @@ title: "Publications"
 ::: {.entry}
 ### Wage and Employment Impact of Minimum Wage: Evidence from Lithuania
 
-<div class="meta">With Linas Tarasonis<br><em>Journal of Comparative Economics, 51(2), 592–609 (2023)</em> · DOI: 10.1016/j.jce.2022.12.002</div>
+<div class="meta">with Linas Tarasonis<br><em>Journal of Comparative Economics, 51(2), 592–609 (2023)</em> · DOI: 10.1016/j.jce.2022.12.002</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jce.2022.12.002">Published paper ↗</a></div>
 
@@ -93,7 +93,7 @@ title: "Publications"
 ::: {.entry}
 ### Dual Returns to Experience
 
-<div class="meta">With Laura Hospido and Alessandro Ruggieri<br><em>Labour Economics, 80, 102290 (2023)</em> · DOI: 10.1016/j.labeco.2022.102290</div>
+<div class="meta">with Laura Hospido and Alessandro Ruggieri<br><em>Labour Economics, 80, 102290 (2023)</em> · DOI: 10.1016/j.labeco.2022.102290</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102290">Published paper ↗</a></div>
 
@@ -104,7 +104,7 @@ title: "Publications"
 ::: {.entry}
 ### Productivity-Enhancing Reallocation during the Great Recession: Evidence from Lithuania
 
-<div class="meta">With Linas Tarasonis<br><em>Oxford Economic Papers, 75(3), 729–749 (2023)</em> · DOI: 10.1093/oep/gpac032</div>
+<div class="meta">with Linas Tarasonis<br><em>Oxford Economic Papers, 75(3), 729–749 (2023)</em> · DOI: 10.1093/oep/gpac032</div>
 
 <div class="resource-links"><a href="https://doi.org/10.1093/oep/gpac032">Published paper ↗</a></div>
 
