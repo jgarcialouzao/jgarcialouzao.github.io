@@ -7,7 +7,7 @@ title: "Media and dissemination"
 
 <div class="meta">in Lithuanian</div>
 
-<div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/3095292/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas">LRT.lt ↗</a> · <a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt ↗</a></div>
+<div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/3095292/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas">LRT.lt ↗</a>·<a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt ↗</a></div>
 
 :::
 
@@ -55,7 +55,7 @@ title: "Media and dissemination"
 
 <div class="meta">in Lithuanian</div>
 
-<div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt ↗</a> · <a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt ↗</a></div>
+<div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt ↗</a>·<a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt ↗</a></div>
 
 :::
 
