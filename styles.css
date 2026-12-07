@@ -283,15 +283,42 @@ summary:focus-visible {
 
 /* 11. EXPANDABLE SECTIONS */
 
+/* Expandable sections */
+
 details {
-  border-top: 1px solid var(--line);
-  padding: 1rem 0;
+  border-top: none;
+  padding: 0.6rem 0;
 }
 
 summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
   cursor: pointer;
-  color: var(--blue);
-  font-size: 0.88rem;
+  color: var(--navy);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::marker {
+  content: "";
+}
+
+summary::after {
+  content: "⌄";
+  color: var(--accent);
+  font-size: 1.3rem;
+  font-weight: 400;
+  margin-left: 1rem;
+}
+
+details[open] summary::after {
+  content: "⌃";
 }
 
 
