@@ -36,8 +36,8 @@ Baltic Journal of Economics · 2024–present
 Vilnius University · 2026–present
 </div>
 
-<details>
-<summary>**Conference committees**</summary>
+<details class="about-service">
+<summary>Conference committees</summary>
 <ul>
 <li>8th Annual Baltic Economic Conference (2026)</li>
 <li>14th CompNet Annual Conference (2025)</li>
@@ -49,8 +49,8 @@ Vilnius University · 2026–present
 </ul>
 </details>
 
-<details><summary>**Referee service**</summary>
-
+<details class="about-service">
+<summary>Referee service</summary>
 The Economic Journal; Labour Economics; Journal of Macroeconomics; Industrial Relations; Journal of Industry, Competition and Trade; De Economist; Economic Systems; Portuguese Economic Journal; Baltic Economic Journal; Annals of Public and Cooperative Economics.
 
 </details>
