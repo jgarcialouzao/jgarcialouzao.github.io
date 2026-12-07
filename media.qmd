@@ -5,9 +5,9 @@ title: "Media and dissemination"
 ::: {.entry}
 ### The fall in fertility in Lithuania
 
-<div class="meta">in Lithuanian</div>
+<div class="meta">in Lithuanian
 
-<div class="resource-links"><a href="https://www.lrt.lt/naujienos/verslas/4/3095292/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas">LRT.lt ↗</a>·<a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt ↗</a></div>
+<a href="https://www.lrt.lt/naujienos/verslas/4/3095292/lb-tris-ketvirtadalius-gimstamumo-mazejimo-lemia-reciau-susilaukiamas-pirmasis-vaikas">LRT.lt ↗</a>·<a href="https://www.delfi.lt/verslo-poziuris/nuomones/lietuvos-bankas-gimstamumo-mazejimas-lietuvoje-ka-rodo-duomenys-ir-ka-gali-padaryti-valstybe-120325286">Delfi.lt ↗</a></div>
 
 :::
 
