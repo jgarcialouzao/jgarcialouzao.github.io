@@ -126,6 +126,7 @@ summary:focus-visible {
   margin: 0 auto;
 
   display: grid;
+
   grid-template-columns:
     minmax(0, 1.35fr)
     minmax(240px, 0.65fr);
@@ -268,13 +269,6 @@ summary:focus-visible {
 
 /* 10. ABOUT PAGE: SECTION SPACING */
 
-/*
-   Remove the redundant top border only when
-   an entry immediately follows a section heading.
-
-   No additional classes are required.
-*/
-
 #quarto-content h2 + .entry {
   border-top: none;
   padding-top: 0.5rem;
@@ -283,7 +277,7 @@ summary:focus-visible {
 
 /* 11. EXPANDABLE SECTIONS */
 
-/* Expandable sections */
+/* Default expandable sections */
 
 details {
   border-top: none;
@@ -291,38 +285,13 @@ details {
 }
 
 summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  list-style: none;
   cursor: pointer;
-  color: var(--navy);
-  font-size: 0.92rem;
-  font-weight: 600;
-}
-
-summary::-webkit-details-marker {
-  display: none;
-}
-
-summary::marker {
-  content: "";
-}
-
-summary::after {
-  content: "⌄";
-  color: var(--accent);
-  font-size: 1.3rem;
-  font-weight: 400;
-  margin-left: 1rem;
-}
-
-details[open] summary::after {
-  content: "⌃";
+  color: var(--blue);
+  font-size: 0.88rem;
 }
 
 
-/* OECD TEAM */
+/* OECD TEAM: EXISTING BEHAVIOR PRESERVED */
 
 details.team,
 details.team-details,
@@ -338,6 +307,79 @@ details.team-details p {
   font-size: 0.85rem;
   line-height: 1.8;
   color: var(--muted);
+}
+
+
+/* ABOUT: CONFERENCE COMMITTEES AND REFEREE SERVICE */
+
+/* Applies only to <details class="about-service"> */
+
+details.about-service {
+  border: none;
+  padding: 0.6rem 0;
+  margin: 0;
+}
+
+details.about-service summary {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 9px;
+
+  list-style: none;
+  cursor: pointer;
+
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+
+  color: var(--navy);
+}
+
+/* Remove browser's default triangle */
+
+details.about-service summary::-webkit-details-marker {
+  display: none;
+}
+
+details.about-service summary::marker {
+  content: "";
+}
+
+/* Nordic-blue arrow immediately after the label */
+
+details.about-service summary::after {
+  content: "⌄";
+
+  color: #6F9DB8;
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1;
+
+  margin-left: 0;
+}
+
+/* Arrow changes direction when expanded */
+
+details.about-service[open] summary::after {
+  content: "⌃";
+}
+
+/* Expanded content */
+
+details.about-service ul,
+details.about-service p {
+  margin: 0.8rem 0 0.5rem;
+  color: var(--muted);
+}
+
+details.about-service ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+details.about-service li {
+  margin-bottom: 0.4rem;
 }
 
 
