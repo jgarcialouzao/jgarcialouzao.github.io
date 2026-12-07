@@ -1,52 +1,364 @@
-:root{--paper:#F3F1EB;--navy:#213B59;--blue:#355F82;--accent:#8DAFC4;--muted:#687F91;--line:#D3D8D5}
-html,body,body.quarto-light,#quarto-content,#quarto-content main,#quarto-header,.navbar,.navbar-collapse,.page-footer,.nav-footer,footer{background:var(--paper)!important;color:var(--navy)!important}
-body{font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:15px;line-height:1.75}a,a:visited{color:var(--blue)!important;text-underline-offset:4px}a:hover{color:var(--navy)!important}
-.navbar{border-bottom:1px solid var(--line)}.navbar-brand{font-family:Manrope,Inter,sans-serif;font-weight:600;letter-spacing:-.035em;color:var(--navy)!important}.navbar-nav .nav-link{font-size:.82rem;letter-spacing:.055em;text-transform:uppercase;color:var(--navy)!important}
-.accent-letter{color:var(--accent)!important}.page-heading{font-family:Manrope,Inter,sans-serif;color:var(--navy);font-size:clamp(1.7rem,3vw,2.3rem);font-weight:600;letter-spacing:.075em;line-height:1.2;margin:2.5rem 0}
-#quarto-content h1::before,#quarto-content h1::after,#quarto-content h2::before,#quarto-content h2::after{content:none!important;display:none!important}
-#quarto-content h2{font-family:Manrope,Inter,sans-serif;color:var(--navy)!important;font-size:1.05rem;font-weight:600;letter-spacing:.075em;text-transform:uppercase;margin:2.8rem 0 1.2rem}
-.hero{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(240px,.65fr);gap:clamp(2.5rem,6vw,6rem);align-items:center;padding:4rem 1rem 3rem}.hero-text{min-width:0}.name-heading{font-family:Manrope,Inter,sans-serif;font-size:clamp(2.2rem,4.1vw,3.8rem);font-weight:500;letter-spacing:-.055em;line-height:1.08;color:var(--navy);margin:0 0 2.3rem;white-space:nowrap}
-.affiliation{border-top:1px solid var(--line);padding:.8rem 0}.affiliation .role{font-size:.92rem;color:var(--navy);margin-bottom:.1rem}.affiliation a{font-size:.86rem}.portrait{width:100%;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}.portrait img{display:block;width:100%;height:auto;max-height:500px;object-fit:cover}.cv-link{display:inline-block;margin-top:1.3rem;font-size:.9rem;font-weight:600}.profile-links{display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;margin-top:1.4rem;font-size:.85rem}
-.entry{border-top:1px solid var(--line);padding:1.4rem 0}.entry h3{font-family:Manrope,Inter,sans-serif;font-size:1.1rem;font-weight:600;letter-spacing:-.02em;line-height:1.4;margin:0 0 .45rem;color:var(--navy)}.meta{font-size:.88rem;line-height:1.65;color:var(--muted)!important}.note{font-size:.84rem;line-height:1.65;color:var(--muted)!important;margin-top:.75rem}.resource-links{display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin-top:.7rem;font-size:.86rem}
-details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;color:var(--blue);font-size:.88rem}details.team{border:0!important;padding-top:0!important;margin-top:.6rem!important}details.team p{max-width:760px;font-size:.85rem;line-height:1.8;color:var(--muted)!important}
-.page-footer{border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)!important}.page-footer .nav-footer,.page-footer .nav-footer-right{flex-wrap:wrap;gap:.6rem;white-space:normal}
-@media(max-width:700px){.hero{grid-template-columns:1fr;gap:2rem;padding-top:2rem}.name-heading{font-size:clamp(1.8rem,8vw,2.6rem);white-space:normal}.portrait{max-width:330px}.page-heading{font-size:1.65rem;letter-spacing:.055em}}
-
-.initial {  color: #213B59 !important;}
-
-.name-light {  color: #8DAFC4 !important;}
+/* =====================================================
+   JOSE GARCIA-LOUZAO
+   Nordic minimalist academic website
+   ===================================================== */
 
 
-.team-details {
-  margin-top: 0.3rem;
+/* 1. COLORS */
+
+:root {
+  --paper: #F3F1EB;
+  --navy: #213B59;
+  --blue: #355F82;
+  --accent: #8DAFC4;
+  --muted: #687F91;
+  --line: #D3D8D5;
+}
+
+
+/* 2. BASE */
+
+html {
+  color-scheme: light;
+}
+
+html,
+body,
+body.quarto-light,
+#quarto-content,
+#quarto-content main,
+#quarto-header,
+.navbar,
+.navbar-collapse,
+.page-footer,
+.nav-footer,
+.quarto-title-banner,
+footer {
+  background-color: var(--paper) !important;
+  color: var(--navy);
+}
+
+body {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: Manrope, Inter, sans-serif;
+  color: var(--navy);
+}
+
+a,
+a:visited {
+  color: var(--blue);
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: var(--navy);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+
+/* 3. NAVIGATION */
+
+.navbar {
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.navbar-nav .nav-link {
+  font-size: 0.82rem;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+
+
+/* 4. PAGE HEADINGS */
+
+.accent-letter {
+  color: var(--accent);
+}
+
+.page-heading {
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  font-weight: 600;
+  letter-spacing: 0.075em;
+  line-height: 1.2;
+  margin: 2.5rem 0;
+}
+
+#quarto-content h2 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  margin: 2.8rem 0 1.2rem;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* Remove decorative heading elements */
+
+#quarto-content h2::before,
+#quarto-content h2::after {
+  content: none;
+}
+
+
+/* 5. HOMEPAGE */
+
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(240px, 0.65fr);
+
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+
+  padding: 4rem 1rem 3rem;
+}
+
+.hero-text {
+  min-width: 0;
+}
+
+.name-heading {
+  font-family: Manrope, Inter, sans-serif;
+  font-size: clamp(2.2rem, 4.1vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.08;
+  color: var(--navy);
+  margin: 0 0 2.3rem;
+  white-space: nowrap;
+}
+
+.name-initial,
+.initial {
+  color: var(--navy);
+}
+
+.name-light {
+  color: var(--accent);
+}
+
+
+/* 6. AFFILIATIONS */
+
+.affiliation {
+  border-top: 1px solid var(--line);
+  padding: 0.8rem 0;
+}
+
+.affiliation .role {
+  font-size: 0.92rem;
+  margin-bottom: 0.1rem;
+}
+
+.affiliation a {
+  font-size: 0.86rem;
+}
+
+
+/* 7. PORTRAIT */
+
+.portrait {
+  width: 100%;
+  overflow: hidden;
+
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% 88%,
+    88% 100%,
+    0 100%
+  );
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+
+/* 8. CV AND PROFILE LINKS */
+
+.cv-link {
+  display: inline-block;
+  margin-top: 1.3rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.2rem;
+  margin-top: 1.4rem;
   font-size: 0.85rem;
-  color: #6b7c8f;
 }
 
-.team-details summary {
-  cursor: pointer;
-  color: #6b8ca3;
+
+/* 9. PUBLICATIONS, RESEARCH, POLICY, SERVICE */
+
+.entry {
+  border-top: 1px solid var(--line);
+  padding: 1.4rem 0;
 }
 
-.team-details[open] summary {
-  margin-bottom: 0.4rem;
+.entry h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.4;
+  margin: 0 0 0.45rem;
 }
 
-.team-details {
-  border: none !important;
-  border-top: none !important;
-  margin-top: 0.25rem;
-  padding-top: 0;
+.entry > p {
+  margin: 0 0 0.3rem;
 }
 
-.team-details summary {
-  border: none !important;
-  border-top: none !important;
+.entry .meta {
+  display: block;
+  margin-top: 0.3rem;
 }
 
-/* Remove redundant divider above first academic service entry */
+.meta {
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
 
-.first-service-entry {
-  border-top: none !important;
+.note {
+  font-size: 0.84rem;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 0.75rem;
+}
+
+.resource-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  margin-top: 0.7rem;
+  font-size: 0.86rem;
+}
+
+
+/* 10. ABOUT PAGE: SECTION SPACING */
+
+/*
+   Remove the redundant top border only when
+   an entry immediately follows a section heading.
+
+   No additional classes are required.
+*/
+
+#quarto-content h2 + .entry {
+  border-top: none;
   padding-top: 0.5rem;
+}
+
+
+/* 11. EXPANDABLE SECTIONS */
+
+details {
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+}
+
+summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-size: 0.88rem;
+}
+
+
+/* OECD TEAM */
+
+details.team,
+details.team-details,
+.team-details {
+  border: none;
+  padding-top: 0;
+  margin-top: 0.35rem;
+}
+
+details.team p,
+details.team-details p {
+  max-width: 760px;
+  font-size: 0.85rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+
+/* 12. GRANTS */
+
+.grants-list li {
+  margin-bottom: 1rem;
+}
+
+
+/* 13. FOOTER */
+
+.page-footer {
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.page-footer .nav-footer,
+.page-footer .nav-footer-right {
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  white-space: normal;
+}
+
+
+/* 14. MOBILE */
+
+@media (max-width: 700px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-top: 2rem;
+  }
+
+  .name-heading {
+    font-size: clamp(1.8rem, 8vw, 2.6rem);
+    white-space: normal;
+  }
+
+  .portrait {
+    max-width: 330px;
+  }
+
+  .page-heading {
+    font-size: 1.65rem;
+    letter-spacing: 0.055em;
+  }
+
 }
