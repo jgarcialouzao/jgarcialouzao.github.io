@@ -43,3 +43,10 @@ details{border-top:1px solid var(--line);padding:1rem 0}summary{cursor:pointer;c
   border: none !important;
   border-top: none !important;
 }
+
+/* Remove redundant divider above first academic service entry */
+
+.first-service-entry {
+  border-top: none !important;
+  padding-top: 0.5rem;
+}
