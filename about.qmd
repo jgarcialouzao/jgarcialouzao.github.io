@@ -10,7 +10,9 @@ I am also a Research Affiliate of the [CESifo Research Network](https://www.cesi
 
 **Contact** [jgarcialouzao@lb.lt](mailto:jgarcialouzao@lb.lt) · [jose.garcia-louzao@evaf.vu.lt](mailto:jose.garcia-louzao@evaf.vu.lt)
 
-[Curriculum vitae ↗](https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9)
+<a class="cv-link" href="https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9">Curriculum vitae ↗</a>
+
+:::
 
 ## Grants & Fellowships
 <ul class="grants-list">
@@ -21,6 +23,8 @@ I am also a Research Affiliate of the [CESifo Research Network](https://www.cesi
 <li><strong>DAINA Polish–Lithuanian Funding Initiative</strong> · 2021<br><span class="meta">S-LL-19-3 · PI: Linas Tarasonis</span></li>
 <li><strong>Fundació Bancària La Caixa PhD Fellowship</strong> · 2015–2019<br><span class="meta">LCF/BQ/DE15/1036001</span></li>
 </ul>
+
+:::
 
 ## Academic & Professional Service
 
