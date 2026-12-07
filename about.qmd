@@ -12,7 +12,7 @@ I am also a Research Affiliate of the [CESifo Research Network](https://www.cesi
 
 <a class="cv-link" href="https://drive.google.com/open?id=1IwNjF8yJBd3CGi8Wz66djeiI7hYKS3V9">Curriculum vitae ↗</a>
 
-:::
+</div>
 
 ## Grants & Fellowships
 <ul class="grants-list">
