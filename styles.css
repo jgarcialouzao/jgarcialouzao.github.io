@@ -72,8 +72,32 @@ details.about-service > summary {
 }
 details.about-service > summary::-webkit-details-marker { display: none; }
 details.about-service > summary::marker { content: ""; }
-details.about-service > summary::after { content: "⌄"; color: #6F9DB8; font-size: 1.3rem; font-weight: 600; line-height: 1; }
-details.about-service[open] > summary::after { content: "⌃"; }
+/* Minimalist Nordic chevron */
+
+details.about-service > summary::after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+
+  border-right: 1.5px solid #6F9DB8;
+  border-bottom: 1.5px solid #6F9DB8;
+
+  transform: rotate(45deg);
+  margin-left: 4px;
+  margin-top: -4px;
+
+  flex-shrink: 0;
+}
+
+/* Rotate upward when expanded */
+
+details.about-service[open] > summary::after {
+  content: "";
+  transform: rotate(225deg);
+  margin-top: 4px;
+}
+
 details.about-service ul { list-style: none; padding-left: 0; }
 details.about-service li { margin-bottom: .4rem; }
 details.about-service ul, details.about-service p { color: var(--muted); margin-top: .8rem; }
