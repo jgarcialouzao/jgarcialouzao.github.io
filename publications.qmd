@@ -58,6 +58,15 @@ title: "Peer-reviewed publications"
 :::
 
 ::: {.entry}
+### The Public-Private Sector Wage Gap in Lithuania: Evidence from Social Security Data
+
+<div class="meta">with Karolina Jonuskaite<br><em>Baltic Journal of Economics, 25(1), 72–87 (2025)</em> · DOI: 10.1080/1406099X.2025.2475593</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1080/1406099X.2025.2475593">Published paper ↗</a></div>
+
+:::
+
+::: {.entry}
 ### The Dynamics of Product and Labor Market Power: Evidence from Lithuania
 
 <div class="meta">with Ziran Ding and Valentin Jouvanceau<br><em>Economics of Transition and Institutional Change, 33(1), 165–194 (2025)</em> · DOI: 10.1111/ecot.12427</div>
@@ -98,6 +107,15 @@ title: "Peer-reviewed publications"
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102290">Published paper ↗</a></div>
 
 <div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/dual-returns_le2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122001804-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4259629#">CESifo Working Paper no. 10032</a> <br><strong>Media coverage and non-technical summaries:</strong> <a href="https://www.bde.es/f/webbde/SES/AnalisisEconomico/Investigacion/Investigacion_destacada/RU_Fall2022_Features_DT2211.pdf">BdE Research Feature</a> · El Confidencial<br><strong>Recognition:</strong> <a href="https://aeet.eu/premio-lluis-fina/">Awarded the Lluis Fina Prize runner-up by Spanish Association of Labor Economics</a></div>
+
+:::
+
+::: {.entry}
+### Wage Growth in Lithuania from 2008 to 2020: Observed Drivers and Underlying Shocks
+
+<div class="meta">with Valentin Jouvanceau<br><em>Baltic Journal of Economics, 23(2), 117–141 (2023)</em> · DOI: 10.1080/1406099X.2023.2254488</div>
+
+<div class="resource-links"><a href="https://doi.org/10.1080/1406099X.2023.2254488">Published paper ↗</a></div>
 
 :::
 
