@@ -9,7 +9,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jdeveco.2026.103821">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials: </strong><a href="https://www.sciencedirect.com/science/article/abs/pii/S0304387826001045?via%3Dihub">Online Appendix</a> · <a href="https://bse.eu/research/labor-market-competition-and-inequality">BSE Working Paper No. 1570</a><br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a> · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
+<div class="note"><strong>Research materials: </strong><a href="https://www.sciencedirect.com/science/article/abs/pii/S0304387826001045?via%3Dihub">Online Appendix</a> · <a href="https://bse.eu/research/labor-market-competition-and-inequality">BSE Working Paper No. 1570</a><br><strong>Media coverage and non-technical summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a> · <a href="https://cepr.org/voxeu/columns/competition-among-firms-labour-market-and-dynamics-wage-inequality">VoxEU</a></div>
 
 :::
 
@@ -20,7 +20,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jmacro.2026.103775">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://www.grid-database.org/research-paper/lithuania-2026">GRID Working Paper</a> · <a href="https://www.grid-database.org/data">GRID Database</a> <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://www.grid-database.org/research-paper/lithuania-2026">GRID Working Paper</a> · <a href="https://www.grid-database.org/data">GRID Database</a> <br><strong>Media coverage and non-technical summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
 
 :::
 
@@ -31,7 +31,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1007/s10888-025-09692-7">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mw_distribution_jei2025">Replication Files<a/> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs10888-025-09692-7/MediaObjects/10888_2025_9692_MOESM1_ESM.pdf">Online Appendix</a> ·  <a href="https://www.lb.lt/uploads/publications/docs/46084_683baf43be5a610e75f71243a4b10395.pdf">LB Discussion Paper no. 37</a> <br><strong>Media and summaries</strong>: <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/mw_distribution_jei2025">Replication Files<a/> · <a href="https://static-content.springer.com/esm/art%3A10.1007%2Fs10888-025-09692-7/MediaObjects/10888_2025_9692_MOESM1_ESM.pdf">Online Appendix</a> ·  <a href="https://www.lb.lt/uploads/publications/docs/46084_683baf43be5a610e75f71243a4b10395.pdf">LB Discussion Paper no. 37</a> <br><strong>Media coverage and non-technical summaries:</strong>: <a href="https://www.delfi.lt/verslo-poziuris/nuomones/jose-garcia-louzao-ka-zinome-apie-darbo-uzmokescio-nelygybe-lietuvoje-120120019">Delfi.lt</a></div>
 
 :::
 
@@ -53,7 +53,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2025.102686">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/coopscareers_le2025">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537125000132-mmc1.pdf">Online Appendix</a> · <a href="https://www.ifo.de/en/cesifo/publications/2025/working-paper/employee-owned-firms-and-careers-young-workers">CESifo Working Paper no. 11632</a> <br><strong>Media and summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong>  <a href="https://smlr.rutgers.edu/faculty-research-engagement/institute-study-employee-ownership-and-profit-sharing/rutgers-smlr-2021-2022-fellows">Funded by The Rutgers Institute for the Study of Employee Ownership and Profit Sharing</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/coopscareers_le2025">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537125000132-mmc1.pdf">Online Appendix</a> · <a href="https://www.ifo.de/en/cesifo/publications/2025/working-paper/employee-owned-firms-and-careers-young-workers">CESifo Working Paper no. 11632</a> <br><strong>Media coverage and non-technical summaries:</strong> <a href="https://wol.iza.org/opinions/how-employee-owned-firms-shape-young-workers-careers">IZA World of Labor</a> · <a href="https://nadaesgratis.es/admin/sin-patron-primer-empleo-en-una-cooperativa">Nada es Gratis</a><br><strong>Recognition:</strong>  <a href="https://smlr.rutgers.edu/faculty-research-engagement/institute-study-employee-ownership-and-profit-sharing/rutgers-smlr-2021-2022-fellows">Funded by The Rutgers Institute for the Study of Employee Ownership and Profit Sharing</a></div>
 
 :::
 
@@ -64,7 +64,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/ecot.12427">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/markups_markdownsLT_etic2024">Replication Files</a> · <a href="https://www.ifo.de/en/cesifo/publications/2024/working-paper/dynamics-product-and-labor-market-power-evidence-lithuania">CESifo Working Paper no. 10883</a> <br><strong>Media and summaries:</strong> <a href="https://cepr.org/voxeu/columns/dissecting-firms-market-power-eu-accession-evidence-lithuania">VoxEU</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/markups_markdownsLT_etic2024">Replication Files</a> · <a href="https://www.ifo.de/en/cesifo/publications/2024/working-paper/dynamics-product-and-labor-market-power-evidence-lithuania">CESifo Working Paper no. 10883</a> <br><strong>Media coverage and non-technical summaries:</strong> <a href="https://cepr.org/voxeu/columns/dissecting-firms-market-power-eu-accession-evidence-lithuania">VoxEU</a></div>
 
 :::
 
@@ -75,7 +75,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1111/irel.12348">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://www.ifo.de/en/cesifo/publications/2023/working-paper/coworker-networks-and-labor-market-outcomes-displaced-workers">CESifo Working Paper no. 10442</a> <br><strong>Media and summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt</a> · <a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt</a> · <a href="https://research.pej.pt/2022/03/coworker-network-effects-on-displaced-workers/">Portuguese Economy Research Report</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://www.ifo.de/en/cesifo/publications/2023/working-paper/coworker-networks-and-labor-market-outcomes-displaced-workers">CESifo Working Paper no. 10442</a> <br><strong>Media coverage and non-technical summaries:</strong> <a href="https://www.delfi.lt/verslo-poziuris/karjera/vu-mokslininkas-sis-darbo-paieskos-budas-yra-pats-efektyviausias-taciau-ne-visi-lietuviai-juo-naudojasi-96255415">Delfi.lt</a> · <a href="https://www.lrt.lt/naujienos/verslas/4/2163583/mokslininkas-pazintys-darbo-rinkoje-nebutinai-yra-blogis-gali-pasitarnauti-ir-darbdaviams-ir-darbuotojams">LRT.lt</a> · <a href="https://research.pej.pt/2022/03/coworker-network-effects-on-displaced-workers/">Portuguese Economy Research Report</a></div>
 
 :::
 
@@ -86,7 +86,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.jce.2022.12.002">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/minwage-lt_jce2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0147596722000889-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4273438#">CESifo Working Paper no. 10064</a> <br><strong>Media and summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/minwage-lt_jce2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0147596722000889-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4273438#">CESifo Working Paper no. 10064</a> <br><strong>Media coverage and non-technical summaries:</strong> Delfi.lt · <a href="https://nadaesgratis.es/admin/salarios-y-empleo-despues-de-una-subida-del-salario-minimo-en-lituania">Nada es Gratis</a></div>
 
 :::
 
@@ -97,7 +97,7 @@ title: "Peer-reviewed publications"
 
 <div class="resource-links"><a href="https://doi.org/10.1016/j.labeco.2022.102290">Published paper ↗</a></div>
 
-<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/dual-returns_le2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122001804-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4259629#">CESifo Working Paper no. 10032</a> <br><strong>Media and summaries:</strong> <a href="https://www.bde.es/f/webbde/SES/AnalisisEconomico/Investigacion/Investigacion_destacada/RU_Fall2022_Features_DT2211.pdf">BdE Research Feature</a> · El Confidencial<br><strong>Recognition:</strong> <a href="https://aeet.eu/premio-lluis-fina/">Awarded the Lluis Fina Prize runner-up by Spanish Association of Labor Economics</a></div>
+<div class="note"><strong>Research materials:</strong> <a href="https://github.com/jgarcialouzao/dual-returns_le2023">Replication Files</a> · <a href="https://ars.els-cdn.com/content/image/1-s2.0-S0927537122001804-mmc1.pdf">Online Appendix</a>· <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4259629#">CESifo Working Paper no. 10032</a> <br><strong>Media coverage and non-technical summaries:</strong> <a href="https://www.bde.es/f/webbde/SES/AnalisisEconomico/Investigacion/Investigacion_destacada/RU_Fall2022_Features_DT2211.pdf">BdE Research Feature</a> · El Confidencial<br><strong>Recognition:</strong> <a href="https://aeet.eu/premio-lluis-fina/">Awarded the Lluis Fina Prize runner-up by Spanish Association of Labor Economics</a></div>
 
 :::
 
