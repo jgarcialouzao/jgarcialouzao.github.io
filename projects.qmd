@@ -14,13 +14,6 @@ Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barre
 
 
 ::: {.entry}
-### Firms and Assortative Mating: Where You Work and Who You Marry
-
-<div class="meta">with Nezih Guner and Alessandro Ruggieri · In progress</div>
-
-:::
-
-::: {.entry}
 
 ### The Labor Market Consequences of Fatal Shocks in Households
 
@@ -28,6 +21,13 @@ Patrick Bennett, Alexander Hijzen, Eliana Viviano, Jonas Fluchtmann, Cesar Barre
 
 :::
 <!--
+::: {.entry}
+### Firms and Assortative Mating: Where You Work and Who You Marry
+
+<div class="meta">with Nezih Guner and Alessandro Ruggieri · In progress</div>
+
+:::
+
 ::: {.entry}
 ### Where Careers Begin: Firm Types and the Gender Wage Gap
 
