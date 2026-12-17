@@ -51,24 +51,6 @@ with Federica Brenna and Stefan Girstmair<br>
 
 ::: {.entry}
 
-### The Public-Private Sector Wage Gap in Lithuania: Evidence from Social Security Data
-
-<div class="meta">with Karolina Jonuškaitė<br>
-<a href="https://www.lb.lt/en/publications/the-public-private-sector-wage-gap-in-lithuania-evidence-from-social-security-data">Lietuvos Bankas Discussion Paper No. 40/2025</a></div>
-
-:::
-
-::: {.entry}
-
-### Wage Growth in Lithuania from 2008 to 2020: Observed Drivers and Underlying Shocks
-
-<div class="meta">with Valentin Jouvanceau<br>
-<a href="https://www.lb.lt/en/publications/wage-growth-in-lithuania-from-2008-to-2020-observed-drivers">Lietuvos Bankas Occasional Paper No. 44/2023</a></div>
-
-:::
-
-::: {.entry}
-
 ### Beyond the Traditional Unemployment Rate during Covid-19 in Lithuania
 
 <div class="meta">with Kristijonas Vėlyvis<br>
